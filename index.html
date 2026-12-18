@@ -255,6 +255,80 @@ details li{margin:6px 0}
 .rule span{font-size:13px;color:var(--muted)}
 .rule .ic{font-size:20px}
 .rule.warn{border-color:rgba(255,159,90,.35)}
+
+/* retention, rfm, heatmap, economics */
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width:920px){.grid2{grid-template-columns:1fr}}
+.callout{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.28);font-size:13.5px;margin-bottom:16px}
+.callout b{color:var(--mint)}
+.callout.warn{background:rgba(255,159,90,.09);border-color:rgba(255,159,90,.32)}
+.callout.warn b{color:var(--orange)}
+.rfm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+@media (max-width:960px){.rfm-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.rfm-grid{grid-template-columns:1fr}}
+.rfm{border-radius:18px;background:var(--panel2);border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.rfm .rt{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rfm .rt span{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.rfm .rb{font-family:var(--num);font-size:30px;font-weight:700;line-height:1.05}
+.rfm .rm{font-size:12.5px;color:var(--muted)}
+.rfm .ra{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--ink)}
+.rfm.champ{border-color:rgba(61,220,151,.35)} .rfm.champ .rt span{color:var(--mint)}
+.rfm.active{border-color:rgba(198,243,107,.3)} .rfm.active .rt span{color:var(--lime)}
+.rfm.once{border-color:rgba(143,124,255,.32)} .rfm.once .rt span{color:var(--violet)}
+.rfm.lapse{border-color:rgba(255,159,90,.35)} .rfm.lapse .rt span{color:var(--orange)}
+.dow-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:14px}
+@media (max-width:780px){.dow-grid{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:480px){.dow-grid{grid-template-columns:repeat(2,1fr)}}
+.dow{border-radius:16px;border:1px solid var(--line);padding:14px 12px;text-align:center;transition:transform .2s,border-color .2s}
+.dow:hover{transform:translateY(-2px);border-color:var(--line2)}
+.dow .dl{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.dow .dv{font-family:var(--num);font-size:21px;font-weight:700;margin:8px 0 4px}
+.dow .ds{font-size:11.5px;color:var(--muted)}
+.dow .dp{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;font-family:var(--num);padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.07);color:var(--ink)}
+.dow.peak{border-color:rgba(61,220,151,.55);box-shadow:0 0 24px rgba(61,220,151,.12)}
+.dow.peak .dp{background:rgba(61,220,151,.18);color:var(--mint)}
+.econ-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:14px 18px;border-radius:16px;background:var(--panel2);border:1px solid var(--line);margin-bottom:16px}
+.econ-ctl{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);font-weight:600}
+.econ-ctl input[type="range"]{accent-color:var(--mint);width:110px;cursor:pointer}
+.econ-ctl input[type="number"]{width:70px;background:var(--bg2);color:var(--ink);border:1px solid var(--line2);border-radius:10px;padding:5px 8px;font:600 13px var(--num);text-align:right}
+.empty{padding:26px 20px;border-radius:16px;border:1px dashed var(--line2);background:rgba(255,255,255,.015);text-align:center;color:var(--muted);font-size:13.5px}
+.empty b{color:var(--ink);display:block;margin-bottom:6px;font-size:14.5px}
+.empty code{background:var(--panel2);padding:2px 6px;border-radius:6px;font-size:12px;color:var(--mint)}
+.upl.ga-up b .ic3{color:var(--violet)}
+.subhead{font-size:16px;font-weight:700;margin:0 0 4px;letter-spacing:-.01em}
+.subnote{font-size:12.5px;color:var(--muted);margin:0 0 14px}
+
+/* section date comparison bar */
+.dbar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px 16px;border-radius:16px;background:var(--panel2);border:1px solid var(--line);margin-bottom:16px}
+.dbar .lbl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-right:2px}
+.dbar .dgrp{display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:100%}
+.dbar .dhint{margin-left:auto;font-size:12px;color:var(--muted);font-family:var(--num);white-space:nowrap}
+.stat b .chip{font-size:11px;margin-left:6px;vertical-align:middle}
+.dow .dchg{display:block;margin-top:5px;font-size:11px;font-weight:700;font-family:var(--num)}
+.dow .dchg.up{color:var(--mint)} .dow .dchg.down{color:var(--red)} .dow .dchg.flat{color:var(--muted)}
+@media (max-width:720px){.dbar .dhint{margin-left:0;width:100%}}
+
+/* executive brief, cohort matrix, basket optimizer */
+.brief{margin-top:20px;border-color:rgba(61,220,151,.28);background:linear-gradient(155deg,rgba(61,220,151,.055),rgba(143,124,255,.035) 55%,rgba(255,255,255,.02))}
+.brief-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.brief-head h3{margin:0;font-family:var(--num);font-size:18px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.brief-head .bdot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint)}
+.brief-acts{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.copybtn{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(61,220,151,.4);background:rgba(61,220,151,.1);color:var(--mint);font:600 12.5px "Inter",sans-serif;padding:7px 13px;border-radius:999px;cursor:pointer;transition:background .2s}
+.copybtn:hover{background:rgba(61,220,151,.2)}
+.brief-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.bitem{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid var(--line);font-size:13px;line-height:1.45}
+.bitem .bic{font-size:16px;line-height:1.2;flex:none}
+.bitem b{color:var(--ink)}
+.bitem.good{border-color:rgba(61,220,151,.32);background:rgba(61,220,151,.05)}
+.bitem.warn{border-color:rgba(255,159,90,.35);background:rgba(255,159,90,.06)}
+.bitem.alert{border-color:rgba(255,107,107,.38);background:rgba(255,107,107,.06)}
+.cohort-tbl{min-width:640px}
+.cohort-tbl th,.cohort-tbl td{text-align:center;padding:9px 8px}
+.cohort-tbl th:first-child,.cohort-tbl td:first-child{text-align:left}
+.cohort-tbl td.c-cell{border-radius:6px;font-weight:600;color:#EEF4F0}
+.cohort-tbl td.c-empty{color:var(--dim)}
+.upl.sku-up b .ic4{color:var(--orange)}
 @media print{.fade{opacity:1!important;transform:none!important}nav,.progress,.upl,.controls{display:none}body{background:#080C0A;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
@@ -266,7 +340,7 @@ details li{margin:6px 0}
   <div class="wrap">
     <div class="brand"><div class="logo">FB</div>FMCG Basket</div>
     <div class="links">
-      <a href="#explore">Explore</a><a href="#compare">Compare</a><a href="#monthly">Monthly</a><a href="#weekly">Weekly</a><a href="#customers">Customers</a><a href="#followers">Followers</a>
+      <a href="#explore">Explore</a><a href="#compare">Compare</a><a href="#monthly">Monthly</a><a href="#weekly">Weekly</a><a href="#customers">Customers</a><a href="#retention">Retention</a><a href="#merch">Basket &amp; Geo</a><a href="#economics">Economics</a><a href="#followers">Followers</a>
     </div>
     <button class="pagebtn" id="pageBtn" type="button"><span class="spark2"></span><span id="pageBtnTxt">Growth ideas</span></button>
   </div>
@@ -288,12 +362,20 @@ details li{margin:6px 0}
           <input type="file" id="file" accept=".xlsx,.xls,.csv" multiple hidden>
         </label>
         <label class="upl small" for="fileMeta">
-          <b>+ Meta ads export (optional)</b>
+          <b>+ Meta ads export (spend, CPM, CTR, freq)</b>
           <input type="file" id="fileMeta" accept=".xlsx,.xls,.csv" hidden>
+        </label>
+        <label class="upl small ga-up" for="fileGA4">
+          <b><span class="ic3">◈</span> + GA4 daily sessions export (optional)</b>
+          <input type="file" id="fileGA4" accept=".xlsx,.xls,.csv" hidden>
         </label>
         <label class="upl small ig-up" for="fileFol">
           <b><span class="ic2">◎</span> + Instagram follows export (optional)</b>
           <input type="file" id="fileFol" accept=".xlsx,.xls,.csv" hidden>
+        </label>
+        <label class="upl small sku-up" for="fileSKU">
+          <b><span class="ic4">◫</span> + Line-item / SKU export (optional)</b>
+          <input type="file" id="fileSKU" accept=".xlsx,.xls,.csv" hidden>
         </label>
         <div class="src"><span class="dot"></span><span id="srcLine">Built-in data</span><button class="linkbtn" id="resetBtn" hidden>Reset</button></div>
       </div>
@@ -314,6 +396,17 @@ details li{margin:6px 0}
       <div><div class="lab" style="font-size:12.5px;color:var(--muted);font-weight:600">Sales per day</div><div class="num" style="font-size:34px;font-weight:700;margin:6px 0" id="ringVal">0</div><div class="cmp" style="font-size:12.5px;color:var(--muted)" id="ringSub">Target AED 3,000 a day</div></div>
     </div>
     <div class="card kpi spark-card tilt"><div class="glow"></div><div class="lab"><span>Daily sales, last 45 days</span><span id="sparkLab" style="color:var(--dim)"></span></div><div class="spark" style="height:120px"><canvas id="spark"></canvas></div></div>
+  </div>
+
+  <div class="card brief fade" id="briefCard">
+    <div class="brief-head">
+      <h3><span class="bdot"></span>Executive Brief &amp; Anomaly Flags</h3>
+      <div class="brief-acts">
+        <div class="seg" id="briefWin"><button data-v="7" class="on">Last 7d vs prev 7d</button><button data-v="start">Since start vs month before</button></div>
+        <button class="copybtn" id="copyBriefBtn" type="button">📋 Copy brief</button>
+      </div>
+    </div>
+    <div class="brief-list" id="briefList"></div>
   </div>
 
   <section id="explore">
@@ -357,9 +450,11 @@ details li{margin:6px 0}
           <button data-v="blocks" class="on">Month blocks</button>
           <button data-v="same">Same dates last month</button>
           <button data-v="calendar">Calendar months</button>
+          <button data-v="custom">Custom range</button>
         </div>
       </div>
     </div>
+    <div id="cmpBarWrap" hidden><div id="cmpBar" class="fade"></div></div>
     <div class="legend fade"><span><i style="background:linear-gradient(90deg,#1FA36A,#3DDC97)"></i>This period</span><span><i style="background:rgba(255,255,255,.25)"></i>Period it's compared with</span></div>
     <div class="pairs" id="pairs"></div>
   </section>
@@ -369,6 +464,7 @@ details li{margin:6px 0}
       <div><div class="kicker">Monthly</div><h2>Month by month</h2><p class="sub" id="monthSub"></p></div>
       <div class="controls"><div class="seg" id="mMetric"><button data-v="sales" class="on">Sales</button><button data-v="orders">Orders</button><button data-v="customers">Customers</button><button data-v="perday">Sales / day</button><button data-v="followers">IG followers</button></div></div>
     </div>
+    <div id="monBar" class="fade"></div>
     <div class="card fade"><div class="chartbox"><canvas id="mChart"></canvas></div></div>
     <div class="card fade tw" style="padding:6px 10px"><table id="mTable"></table></div>
     <p class="note fade" id="mNote"></p>
@@ -379,31 +475,151 @@ details li{margin:6px 0}
       <div><div class="kicker">Weekly</div><h2>Week by week</h2><p class="sub">Monday to Sunday. The dashed line marks the week of your start date. "vs prev week" compares sales per day, so short weeks compare fairly.</p></div>
       <div class="controls">
         <div class="seg" id="wMetric"><button data-v="sales" class="on">Sales</button><button data-v="orders">Orders</button><button data-v="customers">Customers</button><button data-v="aov">Avg order</button><button data-v="followers">IG followers</button></div>
-        <div class="seg" id="wRange"><button data-v="8">8 weeks</button><button data-v="oct" class="on">Since Oct</button><button data-v="all">All</button></div>
       </div>
     </div>
+    <div id="wkBar" class="fade"></div>
     <div class="card fade"><div class="chartbox"><canvas id="wChart"></canvas></div></div>
     <div class="card fade tw" style="padding:6px 10px"><table id="wTable"></table></div>
   </section>
 
   <section id="customers">
     <div class="sec-head fade">
-      <div><div class="kicker">Customers</div><h2 id="custTitle">Customers since 9 Nov</h2><p class="sub">A customer is "new" if their first order in the data falls in the period. The data starts on <span id="firstDate"></span>, so a customer who last ordered before that counts as new.</p></div>
+      <div><div class="kicker">Customers</div><h2 id="custTitle">Customers since 9 Nov</h2><p class="sub">3-way split: <b>New</b> (first order in period), <b>Active Returning</b> (ordered within 60 days), and <b>Reactivated</b> (dormant 60+ days then came back). Data starts on <span id="firstDate"></span>.</p></div>
+      <div class="controls"><div class="seg" id="cMode"><button data-v="count" class="on">Customers</button><button data-v="rev">Revenue (AED)</button><button data-v="share">Revenue share %</button></div></div>
     </div>
+    <div id="custBar" class="fade"></div>
     <div class="card fade">
       <div class="stats" id="custStats"></div>
       <div class="chartbox sm"><canvas id="cChart"></canvas></div>
     </div>
   </section>
 
+  <section id="retention">
+    <div class="sec-head fade">
+      <div><div class="kicker">Retention &amp; Patterns</div><h2>Repeat buying, RFM &amp; peak days</h2><p class="sub">How fast first-time buyers come back, how your customer base splits by loyalty, and which days of the week drive the most orders.</p></div>
+    </div>
+    <div id="retBar" class="fade"></div>
+    <div class="card fade">
+      <h3 class="subhead">First-to-second order retention</h3>
+      <p class="subnote">Only customers whose first order was at least 30, 60 or 90 days before the latest date are counted in each window, so new buyers don't skew the rate.</p>
+      <div class="callout" id="retCallout"></div>
+      <div class="stats" id="retStats"></div>
+      <div class="chartbox sm"><canvas id="rChart"></canvas></div>
+    </div>
+
+    <div class="card fade" style="margin-top:16px">
+      <div class="sec-head" style="margin-bottom:10px">
+        <div><h3 class="subhead">Monthly acquisition cohort matrix</h3><p class="subnote" id="cohortSub">Track whether shoppers acquired in each month actually come back in Month 1, Month 2, Month 3+.</p></div>
+        <div class="controls">
+          <div class="seg" id="cohortMode"><button data-v="pct" class="on">Retention %</button><button data-v="ltv">Cumulative LTV (AED)</button></div>
+        </div>
+      </div>
+      <div class="tw"><table id="cohortTable" class="cohort-tbl"></table></div>
+      <p class="note" id="cohortNote"></p>
+    </div>
+
+    <div class="card fade" style="margin-top:16px">
+      <h3 class="subhead">RFM customer segments</h3>
+      <p class="subnote">Every named customer in the dataset grouped by Recency (days since last order), Frequency (orders) and Monetary value (total AED).</p>
+      <div class="rfm-grid" id="rfmGrid"></div>
+    </div>
+
+    <div class="card fade" style="margin-top:16px">
+      <div class="sec-head" style="margin-bottom:8px">
+        <div><h3 class="subhead">Day-of-week heatmap</h3><p class="subnote" id="dowSub">Average performance by day of week.</p></div>
+        <div class="controls">
+          <div class="seg" id="dowMetric"><button data-v="sales" class="on">Sales</button><button data-v="orders">Orders</button><button data-v="aov">Avg order</button></div>
+        </div>
+      </div>
+      <div class="dow-grid" id="dowGrid"></div>
+    </div>
+  </section>
+
+  <section id="merch">
+    <div class="sec-head fade">
+      <div><div class="kicker">Basket, Geo &amp; Hero SKUs</div><h2>Order value distribution, zones &amp; gateway products</h2><p class="sub">Optimize your free-delivery threshold, see which Dubai communities drive the highest AOV and repeat rate, and spot the Order #1 products that create loyal buyers.</p></div>
+    </div>
+    <div id="merchBar" class="fade"></div>
+    <div class="card fade">
+      <div class="sec-head" style="margin-bottom:10px">
+        <div><h3 class="subhead">Order value distribution &amp; free-delivery threshold optimizer</h3><p class="subnote" id="aovSub">Where baskets cluster and how many orders sit just below your threshold.</p></div>
+        <div class="econ-ctl"><span>Target Threshold</span><input type="number" id="threshInput" min="20" max="1000" step="10" value="150"><span>AED</span><button class="linkbtn" id="threshAutoBtn" type="button" style="margin-left:4px">Auto</button></div>
+      </div>
+      <div class="callout" id="aovCallout"></div>
+      <div class="stats" id="aovStats"></div>
+      <div class="chartbox sm"><canvas id="aovChart"></canvas></div>
+    </div>
+
+    <div class="grid2" style="margin-top:16px">
+      <div class="card fade">
+        <h3 class="subhead">Geo &amp; delivery-zone performance</h3>
+        <p class="subnote" id="geoSub">Orders, sales, AOV and repeat rate by Dubai community / delivery area.</p>
+        <div class="stats" id="geoStats"></div>
+        <div id="geoBody"></div>
+      </div>
+
+      <div class="card fade">
+        <div class="sec-head" style="margin-bottom:10px">
+          <div><h3 class="subhead">Hero-SKU &amp; gateway products</h3><p class="subnote" id="skuSub">Products in Order #1 that turn first-time shoppers into repeat buyers.</p></div>
+          <div class="controls"><div class="seg" id="skuMode"><button data-v="gateway" class="on">Gateway SKUs</button><button data-v="top">Top Revenue</button></div></div>
+        </div>
+        <div class="stats" id="skuStats"></div>
+        <div id="skuBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="economics">
+    <div class="sec-head fade">
+      <div><div class="kicker">Unit Economics &amp; Funnel</div><h2 id="econTitle">Profitability, channels &amp; ad health</h2><p class="sub">MER, Blended CAC, New Customer ROAS, Contribution Margin, Promo Dependency, GA4 Conversion Rate and Meta creative fatigue.</p></div>
+    </div>
+    <div id="econBar" class="fade"></div>
+    <div class="card fade">
+      <div class="econ-bar">
+        <div class="econ-ctl"><span>Est. Gross Margin %</span><input type="range" id="gmRange" min="5" max="75" step="1" value="30"><input type="number" id="gmInput" min="1" max="95" step="1" value="30"><span>%</span></div>
+        <div class="econ-ctl"><span>Avg Delivery / Ops Cost per Order</span><input type="number" id="delInput" min="0" max="200" step="1" value="0"><span>AED</span></div>
+      </div>
+      <div class="stats" id="econStats"></div>
+      <p class="note" id="econNote"></p>
+    </div>
+
+    <div class="grid2" style="margin-top:16px">
+      <div class="card fade">
+        <div class="sec-head" style="margin-bottom:10px">
+          <div><h3 class="subhead">Meta ad fatigue monitor</h3><p class="subnote" id="fatSub">Daily spend vs frequency, CPM or CTR.</p></div>
+          <div class="controls"><div class="seg" id="fatMetric"><button data-v="freq" class="on">Frequency</button><button data-v="cpm">CPM</button><button data-v="ctr">CTR %</button></div></div>
+        </div>
+        <div id="fatWarn"></div>
+        <div class="stats" id="fatStats"></div>
+        <div id="fatBody"><div class="chartbox sm"><canvas id="fatChart"></canvas></div></div>
+      </div>
+
+      <div class="card fade">
+        <h3 class="subhead">Blended funnel &amp; conversion rate (GA4)</h3>
+        <p class="subnote" id="gaSub">Orders divided by daily sessions, plus revenue per session.</p>
+        <div class="stats" id="gaStats"></div>
+        <div id="gaBody"><div class="chartbox sm"><canvas id="gaChart"></canvas></div></div>
+      </div>
+    </div>
+
+    <div class="card fade" style="margin-top:16px">
+      <div class="sec-head" style="margin-bottom:10px">
+        <div><h3 class="subhead">Channels, coupons &amp; promo dependency</h3><p class="subnote" id="chSub">Automatically activates when your tracking-sheet export includes Coupon/Promo or Channel/UTM columns.</p></div>
+        <div class="controls"><div class="seg" id="chMode"><button data-v="coupon" class="on">Coupon codes</button><button data-v="channel">Channels / UTM</button></div></div>
+      </div>
+      <div class="stats" id="chStats"></div>
+      <div id="chBody"></div>
+    </div>
+  </section>
+
   <section id="followers">
     <div class="sec-head fade">
       <div><div class="kicker">Instagram</div><h2 id="folTitle">New followers</h2><p class="sub" id="folSub"></p></div>
-      <div class="controls"><div class="seg" id="fRange"><button data-v="30">30 days</button><button data-v="start" class="on">Since start date</button><button data-v="oct">Since Oct</button><button data-v="year">This year</button></div></div>
     </div>
+    <div id="folBar" class="fade"></div>
     <div class="card fade">
       <div class="fstats" id="folStats"></div>
-      <div class="legend"><span><i style="background:linear-gradient(90deg,#F77737,#E1306C)"></i>New followers that day</span><span><i style="background:rgba(255,255,255,.55)"></i>Same day a month earlier</span><span><i style="background:#C6F36B"></i>7-day average</span></div>
+      <div class="legend"><span><i style="background:linear-gradient(90deg,#F77737,#E1306C)"></i>New followers that day</span><span id="folCmpLeg"><i style="background:rgba(255,255,255,.55)"></i>Comparison period</span><span><i style="background:#C6F36B"></i>7-day average</span></div>
       <div class="chartbox"><canvas id="fChart"></canvas></div>
     </div>
     <p class="note fade" id="fNote"></p>
@@ -421,7 +637,14 @@ details li{margin:6px 0}
         <li>Uploading an Excel export replaces orders with the same Order ID and adds new ones. It is saved in this browser only.</li>
         <li><b>New IG followers</b> are Instagram "Follows" per day from Meta Business Suite (Insights › Results › Instagram). Meta counts days in Pacific time and doesn't show unfollows, so these are people who followed, not the net change. When follower data stops before the sales data, the comparison uses the same number of days in both periods.</li>
         <li>To update followers, export "Follows" from Meta Business Suite and drop it on "+ Instagram follows export".</li>
-        <li>An optional Meta Ads export (one row per day with "Day" and "Amount spent (AED)") adds ad spend to the tables.</li>
+        <li><b>Retention &amp; RFM</b> use named, non-voided orders. 30/60/90-day repeat rates only evaluate customers whose first order occurred at least 30/60/90 days before the latest date in the data.</li>
+        <li><b>Unit Economics</b>: MER = Total Sales ÷ Ad Spend. Blended CAC = Ad Spend ÷ New Customers. New Customer ROAS = New Customer Revenue ÷ Ad Spend. Contribution Margin = (Sales × Gross Margin %) − (Orders × Delivery Cost) − Ad Spend.</li>
+        <li><b>Meta Ads export</b> (daily rows with "Day" and "Amount spent (AED)") also reads optional "Frequency", "CPM", "CTR", "Impressions" and "Clicks" columns to power the Ad Fatigue monitor.</li>
+        <li><b>GA4 export</b> (daily rows with "Date" and "Sessions") unlocks Blended Conversion Rate (Orders ÷ Sessions) and Revenue per Session.</li>
+        <li><b>Coupons &amp; Channels</b>: include optional "Coupon" / "Promo Code", "Channel" / "UTM Source" and "Discount" columns in your order Excel export to track Promo Dependency and channel ROI.</li>
+        <li><b>3-Way Customer Split</b>: Reactivated customers are existing buyers who placed an order after 60+ days of inactivity.</li>
+        <li><b>LTV:CAC &amp; Payback</b>: Margin-Adjusted LTV = (Avg Customer Revenue × Gross Margin %) − (Avg Orders × Delivery Cost). LTV:CAC target is ≥ 3.0x. Payback Orders = Blended CAC ÷ Contribution Profit per Order.</li>
+        <li><b>Geo &amp; Gateway SKUs</b>: Add an optional "Area" / "Community" / "Zone" column to your order Excel export for community performance, and include "Product" / "SKU" columns (or upload a separate Line-Item export) to unlock Gateway SKU tracking.</li>
       </ul>
     </details>
   </footer>
@@ -513,7 +736,15 @@ function monthEnd(s){ return new Date(Date.UTC(+s.slice(0,4), +s.slice(5,7), 0))
 function toast(msg){ const t=$('#toast'); t.textContent=msg; gsap.killTweensOf(t); gsap.timeline().to(t,{opacity:1,y:0,duration:.35,ease:'back.out(2)'}).to(t,{opacity:0,y:20,duration:.3,delay:4}); }
 
 /* ---------- data ---------- */
-let ORDERS=[], ADS={}, FOL={}, source=BUILTIN_SRC;
+let ORDERS=[], ADS={}, FOL={}, GA4={}, ITEMS=[], source=BUILTIN_SRC;
+const ECON={gm:30, del:0, thresh:null};
+function loadItems(){ ITEMS=[]; try{ const x=JSON.parse(localStorage.getItem('fmcgReport.items')||'[]'); if(Array.isArray(x)) ITEMS=x; }catch(_){} }
+function saveItems(){ try{ localStorage.setItem('fmcgReport.items',JSON.stringify(ITEMS)); }catch(_){} }
+function loadEcon(){ try{ const e=JSON.parse(localStorage.getItem('fmcgReport.econ')||'null'); if(e){ if(e.gm!=null) ECON.gm=+e.gm; if(e.del!=null) ECON.del=+e.del; if(e.thresh!=null) ECON.thresh=+e.thresh; } }catch(_){} }
+function saveEcon(){ try{ localStorage.setItem('fmcgReport.econ',JSON.stringify(ECON)); }catch(_){} }
+function adRec(d){ const x=ADS[d]; if(x==null) return null; return typeof x==='number'? {spend:x,freq:null,cpm:null,ctr:null,imp:0,clicks:0} : x; }
+function loadGA4(){ GA4={}; try{ Object.assign(GA4, JSON.parse(localStorage.getItem('fmcgReport.ga4')||'{}')); }catch(_){} }
+function saveGA4(extra){ try{ const cur=JSON.parse(localStorage.getItem('fmcgReport.ga4')||'{}'); localStorage.setItem('fmcgReport.ga4',JSON.stringify(Object.assign(cur,extra))); }catch(_){} }
 function loadFol(){ FOL={}; const b=dnum(FOLLOWS.start); FOLLOWS.d.forEach((v,i)=>FOL[dstr(b+i)]=v); try{ Object.assign(FOL, JSON.parse(localStorage.getItem('fmcgReport.fol')||'{}')); }catch(e){} }
 function folEnd(){ let m=''; for(const k in FOL) if(k>m) m=k; return m; }
 function folSum(a,b){ let s=0,n=0; for(let d=dnum(a);d<=dnum(b);d++){ const v=FOL[dstr(d)]; if(v!=null){s+=v;n++;} } return {s,n}; }
@@ -521,7 +752,92 @@ function folSum(a,b){ let s=0,n=0; for(let d=dnum(a);d<=dnum(b);d++){ const v=FO
 function folPair(cur,prv){ const e=folEnd(); if(!e||e<cur[0]) return null; const end=e<cur[1]?e:cur[1]; const days=dnum(end)-dnum(cur[0])+1;
   const c=folSum(cur[0],end), p=folSum(prv[0], end<cur[1]? dstr(dnum(prv[0])+days-1) : prv[1]); if(!c.n||!p.n) return null; return {c:c.s,p:p.s,days,clipped:end<cur[1],end}; }
 const xs={metric:'sales',gran:'day',cmp:'prev',preset:'30',from:null,to:null};
-const state={fRange:'start',start:DEFAULT_START, mode:'blocks', mMetric:'sales', wMetric:'sales', wRange:'oct'};
+const state={start:DEFAULT_START, mode:'blocks', mMetric:'sales', wMetric:'sales', cMode:'count', dowMetric:'sales', fatMetric:'freq', chMode:'coupon', briefWin:'7', cohortMode:'pct', skuMode:'gateway'};
+const DCONF={
+  cmp:{preset:'30',cmp:'prev',from:null,to:null,presets:[['7','7d'],['30','30d'],['tm','This month'],['lm','Last month'],['start','Since start']],cmps:[['prev','Previous period'],['month','Month before']]},
+  mon:{preset:'all',cmp:'prev',from:null,to:null,presets:[['3m','3 months'],['6m','6 months'],['start','Since start'],['all','All']],cmps:[['prev','Previous month'],['off','Off']]},
+  wk:{preset:'oct',cmp:'prev',from:null,to:null,presets:[['56','8 weeks'],['oct','Since Oct'],['start','Since start'],['all','All']],cmps:[['prev','Previous week'],['month','Month before'],['off','Off']]},
+  cust:{preset:'start',cmp:'month',from:null,to:null,presets:[['7','7d'],['30','30d'],['tm','This month'],['lm','Last month'],['start','Since start'],['all','All']],cmps:[['prev','Previous period'],['month','Month before'],['off','Off']]},
+  ret:{preset:'all',cmp:'prev',from:null,to:null,presets:[['30','30d'],['90','90d'],['start','Since start'],['all','All']],cmps:[['prev','Previous period'],['month','Month before'],['off','Off']]},
+  econ:{preset:'start',cmp:'month',from:null,to:null,presets:[['7','7d'],['30','30d'],['tm','This month'],['lm','Last month'],['start','Since start'],['all','All']],cmps:[['prev','Previous period'],['month','Month before'],['off','Off']]},
+  merch:{preset:'start',cmp:'month',from:null,to:null,presets:[['7','7d'],['30','30d'],['tm','This month'],['lm','Last month'],['start','Since start'],['all','All']],cmps:[['prev','Previous period'],['month','Month before'],['off','Off']]},
+  fol:{preset:'start',cmp:'month',from:null,to:null,presets:[['7','7d'],['30','30d'],['tm','This month'],['start','Since start'],['year','This year']],cmps:[['prev','Previous period'],['month','Month before'],['off','Off']]}
+};
+function calcPreset(p, lo, hi){
+  if(p==='7') return [dstr(Math.max(dnum(lo),dnum(hi)-6)), hi];
+  if(p==='30') return [dstr(Math.max(dnum(lo),dnum(hi)-29)), hi];
+  if(p==='56') return [dstr(Math.max(dnum(lo),dnum(hi)-55)), hi];
+  if(p==='90') return [dstr(Math.max(dnum(lo),dnum(hi)-89)), hi];
+  if(p==='3m') return [dstr(Math.max(dnum(lo),dnum(shiftMonth(hi,-3)))), hi];
+  if(p==='6m') return [dstr(Math.max(dnum(lo),dnum(shiftMonth(hi,-6)))), hi];
+  if(p==='tm') return [hi.slice(0,8)+'01', hi];
+  if(p==='lm'){ const s=shiftMonth(hi.slice(0,8)+'01',-1); return [s, monthEnd(s)]; }
+  if(p==='oct') return [dstr(Math.max(dnum(lo),dnum('2026-10-01'))), hi];
+  if(p==='year') return [hi.slice(0,4)+'-01-01', hi];
+  if(p==='start') return [state.start, hi];
+  return [lo, hi];
+}
+function resolveBar(key, lo, hi){
+  const c=DCONF[key];
+  let a=c.from, b=c.to;
+  if(c.preset!=='custom'){ [a,b]=calcPreset(c.preset, lo, hi); }
+  if(!a) a=lo; if(!b) b=hi;
+  if(a<lo) a=lo; if(b>hi) b=hi; if(a>b) [a,b]=[b,a];
+  c.from=a; c.to=b;
+  const len=dnum(b)-dnum(a)+1;
+  let pa=null, pb=null;
+  if(c.cmp==='prev'){ pa=dstr(dnum(a)-len); pb=dstr(dnum(a)-1); }
+  else if(c.cmp==='month'){ pa=shiftMonth(a,-1); pb=shiftMonth(b,-1); }
+  const fIn=$('#'+key+'From'), tIn=$('#'+key+'To');
+  if(fIn){ fIn.min=lo; fIn.max=hi; fIn.value=a; $('#'+key+'FromTxt').textContent=niceY(a); }
+  if(tIn){ tIn.min=lo; tIn.max=hi; tIn.value=b; $('#'+key+'ToTxt').textContent=niceY(b); }
+  const hint=$('#'+key+'Hint');
+  if(hint){
+    if(c.cmp==='off') hint.textContent=`${span(a,b)} (${len}d) · comparison off`;
+    else if(key==='mon') hint.textContent=`${span(a,b)} · dashed line = previous month`;
+    else if(key==='wk') hint.textContent=`${span(a,b)} · dashed line = ${c.cmp==='prev'?'previous week':'same week month before'}`;
+    else hint.textContent=`vs ${span(pa,pb)} (${len}d)`;
+  }
+  return {a,b,pa,pb,len,cmp:c.cmp};
+}
+function mountDateBar(targetId, key, onChange){
+  const host=$(targetId); if(!host) return;
+  const c=DCONF[key];
+  const bar=el('div','dbar');
+  const g1=el('div','dgrp');
+  g1.append(el('span','lbl','Dates'));
+  const d1=el('label','datebtn'); d1.innerHTML=`<span class="cal">◷</span><span id="${key}FromTxt"></span><input type="date" id="${key}From" aria-label="From date">`;
+  const d2=el('label','datebtn'); d2.innerHTML=`<span class="cal">◷</span><span id="${key}ToTxt"></span><input type="date" id="${key}To" aria-label="To date">`;
+  g1.append(d1, el('span','to','to'), d2);
+  const pSeg=el('div','seg'); pSeg.id=key+'Preset';
+  c.presets.forEach(([v,l])=>{ const b=el('button',v===c.preset?'on':'',l); b.dataset.v=v; pSeg.append(b); });
+  g1.append(pSeg);
+  bar.append(g1);
+
+  const g2=el('div','dgrp');
+  g2.append(el('span','lbl','Compare with'));
+  const cSeg=el('div','seg'); cSeg.id=key+'Cmp';
+  c.cmps.forEach(([v,l])=>{ const b=el('button',v===c.cmp?'on':'',l); b.dataset.v=v; cSeg.append(b); });
+  g2.append(cSeg);
+  bar.append(g2);
+
+  const hint=el('span','dhint'); hint.id=key+'Hint'; bar.append(hint);
+  host.replaceChildren(bar);
+
+  [d1,d2].forEach(lbl=>lbl.addEventListener('click',()=>{ const i=lbl.querySelector('input'); try{ i.showPicker(); }catch(_){} }));
+  pSeg.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    pSeg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+    const bg=pSeg.querySelector('.pillbg'); if(bg) gsap.to(bg,{opacity:1,duration:.2});
+    segPill(pSeg); c.preset=b.dataset.v; onChange();
+  }));
+  cSeg.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    cSeg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+    segPill(cSeg); c.cmp=b.dataset.v; onChange();
+  }));
+  const setCustom=()=>{ c.preset='custom'; pSeg.querySelectorAll('button').forEach(x=>x.classList.remove('on')); const bg=pSeg.querySelector('.pillbg'); if(bg) gsap.to(bg,{opacity:0,duration:.2}); };
+  $('#'+key+'From').addEventListener('change',e=>{ if(e.target.value){ setCustom(); c.from=e.target.value; if(c.to&&c.to<c.from) c.to=c.from; onChange(); } });
+  $('#'+key+'To').addEventListener('change',e=>{ if(e.target.value){ setCustom(); c.to=e.target.value; if(c.from&&c.from>c.to) c.from=c.to; onChange(); } });
+}
 const BUILT_MAX = BUILTIN.reduce((a,r)=>r[4]>a?r[4]:a,'');
 function loadBuiltin(){ ORDERS = BUILTIN.map(([id,c,s,t,d]) => ({id:String(id), c, v:s==='V', t, d})); }
 function saveLocal(){ try{ localStorage.setItem('fmcgReport.orders',JSON.stringify(ORDERS)); localStorage.setItem('fmcgReport.ads',JSON.stringify(ADS)); localStorage.setItem('fmcgReport.src',source);}catch(e){} }
@@ -550,13 +866,28 @@ function parseOrders(wb){
   const out=[];
   for (const name of wb.SheetNames){
     const rows=XLSX.utils.sheet_to_json(wb.Sheets[name],{header:1,raw:true,defval:''});
-    const f=findCols(rows,{id:[/^orderid$/,/^order$/],total:[/^total$/,/^ordertotal$/],date:[/^dateadded$/,/^orderdate$/,/^date$/],status:[/^status$/,/^orderstatus$/],_cust:[/^customer$/,/^customername$/]});
+    const f=findCols(rows,{
+      id:[/^orderid$/,/^order$/],total:[/^total$/,/^ordertotal$/],date:[/^dateadded$/,/^orderdate$/,/^date$/],status:[/^status$/,/^orderstatus$/],
+      _cust:[/^customer$/,/^customername$/],
+      _cp:[/^coupon$/,/^couponcode$/,/^promo$/,/^promocode$/,/^discountcode$/],
+      _ch:[/^channel$/,/^source$/,/^utmsource$/,/^campaign$/,/^attribution$/],
+      _ds:[/^discount$/,/^coupondiscount$/,/^discountamount$/],
+      _ar:[/^area$/,/^community$/,/^zone$/,/^district$/,/^city$/,/^emirate$/,/^shippingcity$/,/^deliveryarea$/],
+      _pr:[/^product$/,/^productname$/,/^item$/,/^itemname$/,/^sku$/]
+    });
     if (!f) continue;
     for (const r of rows.slice(f.row+1)){
       const id=String(r[f.col.id]).trim(); if(!id||!/\d/.test(id)) continue;
       const d=parseDate(r[f.col.date]); if(!d) continue;
       const cust=f.col._cust!=null?norm(r[f.col._cust]):'';
-      out.push({id, c:cust?hash(cust):'', v:isVoid(r[f.col.status]), t:num(r[f.col.total]), d});
+      const cp=f.col._cp!=null?String(r[f.col._cp]||'').trim():'';
+      const ch=f.col._ch!=null?String(r[f.col._ch]||'').trim():'';
+      const ds=f.col._ds!=null?Math.abs(num(r[f.col._ds])):0;
+      const ar=f.col._ar!=null?String(r[f.col._ar]||'').trim():'';
+      const pr=f.col._pr!=null?String(r[f.col._pr]||'').trim():'';
+      const rec={id, c:cust?hash(cust):'', v:isVoid(r[f.col.status]), t:num(r[f.col.total]), d};
+      if(cp) rec.cp=cp; if(ch) rec.ch=ch; if(ds) rec.ds=ds; if(ar) rec.ar=ar; if(pr) rec.pr=pr;
+      out.push(rec);
     }
   }
   return out;
@@ -565,11 +896,82 @@ function parseAds(wb){
   const out={};
   for (const name of wb.SheetNames){
     const rows=XLSX.utils.sheet_to_json(wb.Sheets[name],{header:1,raw:true,defval:''});
-    const f=findCols(rows,{day:[/^day$/,/^date$/,/^reportingstarts$/],spend:[/^amountspent/,/^spend/]});
+    const f=findCols(rows,{
+      day:[/^day$/,/^date$/,/^reportingstarts$/],spend:[/^amountspent/,/^spend/],
+      _freq:[/^frequency$/],_cpm:[/^cpm/],_ctr:[/^ctr/],_imp:[/^impressions$/],_clicks:[/^linkclicks$/,/^clicks/]
+    });
     if (!f) continue;
-    for (const r of rows.slice(f.row+1)){ const d=parseDate(r[f.col.day]); if(!d) continue; out[d]=(out[d]||0)+num(r[f.col.spend]); }
+    for (const r of rows.slice(f.row+1)){
+      const d=parseDate(r[f.col.day]); if(!d) continue;
+      const cur=out[d]||{spend:0,freqSum:0,freqN:0,cpmSum:0,cpmN:0,ctrSum:0,ctrN:0,imp:0,clicks:0};
+      cur.spend+=num(r[f.col.spend]);
+      if(f.col._freq!=null&&r[f.col._freq]!==''){ const v=num(r[f.col._freq]); if(v>0){ cur.freqSum+=v; cur.freqN++; } }
+      if(f.col._cpm!=null&&r[f.col._cpm]!==''){ const v=num(r[f.col._cpm]); if(v>0){ cur.cpmSum+=v; cur.cpmN++; } }
+      if(f.col._ctr!=null&&r[f.col._ctr]!==''){ const v=num(r[f.col._ctr]); if(v>0){ cur.ctrSum+=v; cur.ctrN++; } }
+      if(f.col._imp!=null) cur.imp+=num(r[f.col._imp]);
+      if(f.col._clicks!=null) cur.clicks+=num(r[f.col._clicks]);
+      out[d]=cur;
+    }
+  }
+  const clean={};
+  for(const [d,x] of Object.entries(out)){
+    const cpm = x.cpmN ? x.cpmSum/x.cpmN : (x.imp>0 ? x.spend/x.imp*1000 : null);
+    const ctr = x.ctrN ? x.ctrSum/x.ctrN : (x.imp>0 && x.clicks>0 ? x.clicks/x.imp*100 : null);
+    const freq = x.freqN ? x.freqSum/x.freqN : null;
+    clean[d]={spend:x.spend, freq, cpm, ctr, imp:x.imp, clicks:x.clicks};
+  }
+  return clean;
+}
+function parseGA4(wb){
+  const out={};
+  for (const name of wb.SheetNames){
+    const rows=XLSX.utils.sheet_to_json(wb.Sheets[name],{header:1,raw:true,defval:''});
+    const f=findCols(rows,{day:[/^date$/,/^day$/],sess:[/^sessions$/,/^visits$/],_users:[/^users$/,/^activeusers$/,/^totalusers$/]});
+    if (!f) continue;
+    for (const r of rows.slice(f.row+1)){
+      let raw=r[f.col.day];
+      if(typeof raw==='number'&&raw>20200000&&raw<20991231){ const s=String(Math.floor(raw)); raw=`${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`; }
+      else if(typeof raw==='string'&&/^\d{8}$/.test(raw.trim())){ const s=raw.trim(); raw=`${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`; }
+      const d=parseDate(raw); if(!d) continue;
+      out[d]=(out[d]||0)+num(r[f.col.sess]);
+    }
   }
   return out;
+}
+function parseItems(wb){
+  const out=[];
+  for (const name of wb.SheetNames){
+    const rows=XLSX.utils.sheet_to_json(wb.Sheets[name],{header:1,raw:true,defval:''});
+    const f=findCols(rows,{
+      id:[/^orderid$/,/^order$/],
+      sku:[/^product$/,/^productname$/,/^item$/,/^itemname$/,/^sku$/,/^model$/],
+      _cat:[/^category$/,/^brand$/,/^department$/],
+      _qty:[/^qty$/,/^quantity$/],
+      _rev:[/^total$/,/^linetotal$/,/^price$/,/^amount$/,/^revenue$/]
+    });
+    if (!f) continue;
+    for (const r of rows.slice(f.row+1)){
+      const id=String(r[f.col.id]).trim(); if(!id||!/\d/.test(id)) continue;
+      const sku=String(r[f.col.sku]||'').trim(); if(!sku) continue;
+      const cat=f.col._cat!=null?String(r[f.col._cat]||'').trim():'';
+      const qty=f.col._qty!=null?(num(r[f.col._qty])||1):1;
+      const rev=f.col._rev!=null?num(r[f.col._rev]):0;
+      out.push({id, sku, cat, qty, rev});
+    }
+  }
+  return out;
+}
+async function handleItems(file){
+  try{ const rows=parseItems(await readWB(file));
+    if(!rows.length){ toast('No line items found. File needs "Order ID" and "Product" (or "SKU") columns.'); return; }
+    ITEMS=rows; saveItems(); render('update'); toast(`Loaded ${rows.length.toLocaleString()} line items for Gateway SKU analysis.`);
+  }catch(e){ console.error(e); toast('Could not read that SKU file.'); }
+}
+async function handleGA4(file){
+  try{ const a=parseGA4(await readWB(file)); const n=Object.keys(a).length;
+    if(!n){ toast('No daily rows found. Export from GA4 with "Date" and "Sessions" columns.'); return; }
+    Object.assign(GA4,a); saveGA4(a); render('update'); toast(`Added GA4 sessions for ${n} days.`);
+  }catch(e){ console.error(e); toast('Could not read that GA4 file.'); }
 }
 function parseFol(wb){
   const out={};
@@ -605,16 +1007,54 @@ async function handleAds(file){
 }
 
 /* ---------- aggregation ---------- */
-function agg(a,b){
-  const A=dnum(a), B=dnum(b); let sales=0,orders=0,voids=0,blank=0; const cust=new Set(), cnt={};
-  for (const o of ORDERS){ const n=dnum(o.d); if(n<A||n>B) continue; if(o.v){voids++;continue;} sales+=o.t; orders++; if(o.c){cust.add(o.c); cnt[o.c]=(cnt[o.c]||0)+1;} else blank++; }
-  let ads=0, adDays=0; for(let n=A;n<=B;n++){ const s=ADS[dstr(n)]; if(s!=null){ads+=s;adDays++;} }
-  let newc=0; for (const c of cust){ const f=FIRST[c]; if(f>=A&&f<=B) newc++; }
-  const F=folSum(a,b);
-  return {fol:F.s,folDays:F.n,a,b,sales,orders,voids,blank,cust,customers:cust.size,newc,ret:cust.size-newc,repeat:Object.values(cnt).filter(x=>x>1).length,aov:orders?sales/orders:0,days:B-A+1,perday:sales/(B-A+1),ads,adDays};
+let FIRST={}, CDATES={};
+function computeFirst(){
+  FIRST={}; CDATES={};
+  for (const o of ORDERS){
+    if(o.v||!o.c) continue;
+    const n=dnum(o.d);
+    if(FIRST[o.c]==null||n<FIRST[o.c]) FIRST[o.c]=n;
+    if(!CDATES[o.c]) CDATES[o.c]=[];
+    CDATES[o.c].push(n);
+  }
+  for(const k in CDATES) CDATES[k].sort((a,b)=>a-b);
 }
-let FIRST={};
-function computeFirst(){ FIRST={}; for (const o of ORDERS){ if(o.v||!o.c) continue; const n=dnum(o.d); if(FIRST[o.c]==null||n<FIRST[o.c]) FIRST[o.c]=n; } }
+function custClassIn(c, A, B){
+  const f=FIRST[c];
+  if(f>=A && f<=B) return 'new';
+  const ds=CDATES[c];
+  if(!ds) return 'active';
+  let lastBefore=null, firstIn=null;
+  for(const n of ds){
+    if(n<A) lastBefore=n;
+    else if(n<=B){ firstIn=n; break; }
+  }
+  if(lastBefore!=null && firstIn!=null && (firstIn - lastBefore)>=60) return 'react';
+  return 'active';
+}
+function agg(a,b){
+  const A=dnum(a), B=dnum(b); let sales=0,orders=0,voids=0,blank=0,newRev=0,retRev=0,actRev=0,reactRev=0,anonRev=0; const cust=new Set(), cnt={}, cCls={};
+  for (const o of ORDERS){
+    const n=dnum(o.d); if(n<A||n>B) continue; if(o.v){voids++;continue;}
+    sales+=o.t; orders++;
+    if(o.c){
+      cust.add(o.c); cnt[o.c]=(cnt[o.c]||0)+1;
+      const cl=cCls[o.c]||(cCls[o.c]=custClassIn(o.c,A,B));
+      if(cl==='new') newRev+=o.t;
+      else if(cl==='react'){ retRev+=o.t; reactRev+=o.t; }
+      else { retRev+=o.t; actRev+=o.t; }
+    } else { blank++; anonRev+=o.t; }
+  }
+  let ads=0, adDays=0, sess=0, sessDays=0;
+  for(let n=A;n<=B;n++){
+    const k=dstr(n); const ar=adRec(k); if(ar){ads+=ar.spend;adDays++;}
+    const sv=GA4[k]; if(sv!=null){sess+=sv;sessDays++;}
+  }
+  let newc=0, reactc=0, actc=0;
+  for (const c of cust){ const cl=cCls[c]; if(cl==='new') newc++; else if(cl==='react') reactc++; else actc++; }
+  const F=folSum(a,b);
+  return {fol:F.s,folDays:F.n,a,b,sales,orders,voids,blank,newRev,retRev,actRev,reactRev,anonRev,cust,customers:cust.size,newc,ret:actc+reactc,actc,reactc,repeat:Object.values(cnt).filter(x=>x>1).length,aov:orders?sales/orders:0,days:B-A+1,perday:sales/(B-A+1),ads,adDays,sess,sessDays};
+}
 function range(){ let lo=Infinity,hi=-Infinity; for(const o of ORDERS){ const n=dnum(o.d); if(n<lo)lo=n; if(n>hi)hi=n; } return [dstr(lo),dstr(hi)]; }
 
 /* ---------- comparison modes ---------- */
@@ -632,6 +1072,9 @@ function pairs(start, hi){
     out.reverse();
   } else if (state.mode==='same'){
     out.push({title:`${span(start,hi)}`, cur:[start,hi], prv:[shiftMonth(start,-1), shiftMonth(hi,-1)], partial:false, label:'Same dates last month'});
+  } else if (state.mode==='custom'){
+    const [lo]=range(); const r=resolveBar('cmp',lo,hi);
+    out.push({title:`${span(r.a,r.b)}`, cur:[r.a,r.b], prv:[r.pa,r.pb], partial:false, label:r.cmp==='prev'?'Previous period':'Month before'});
   } else {
     let a=start.slice(0,8)+'01';
     while (dnum(a)<=dnum(hi)){
@@ -694,14 +1137,18 @@ function render(kind){
   $('#startTxt').textContent='From '+niceY(state.start);
   $('#firstDate').textContent=niceY(lo);
   $('#srcLine').textContent=`${source} · data to ${niceY(hi)}`;
-  $('#resetBtn').hidden = source===BUILTIN_SRC;
+  $('#resetBtn').hidden = source===BUILTIN_SRC && !Object.keys(ADS).length && !Object.keys(GA4).length && !ITEMS.length;
   $('#h1date').textContent='to '+nice(hi);
   $('#eyebrow').textContent='Live to '+niceY(hi);
   renderKPIs(hi);
+  renderBrief(lo,hi);
   renderPairs(hi, kind);
   renderMonthly(lo,hi);
   renderWeekly(lo,hi);
   renderCustomers(hi);
+  renderRetention(lo,hi);
+  renderMerch(lo,hi);
+  renderEconomics(lo,hi);
   renderPace(hi);
   renderFollowers(hi);
   renderExplore();
@@ -778,30 +1225,35 @@ function renderExplore(){
 }
 function renderFollowers(hi){
   const e=folEnd(); if(!e){ $('#folSub').textContent='No follower data yet.'; return; }
-  const r=state.fRange||'start';
-  const a = r==='30'? dstr(dnum(e)-29) : r==='oct'? '2026-10-01' : r==='year'? e.slice(0,4)+'-01-01' : state.start;
-  const fp=folPair([state.start,hi],[shiftMonth(state.start,-1),shiftMonth(hi,-1)]);
+  const flo=FOLLOWS.start;
+  const r=resolveBar('fol',flo,e);
   $('#folTitle').replaceChildren(document.createTextNode('New '), el('span','ig','Instagram'), document.createTextNode(' followers'));
-  $('#folSub').textContent=`People who followed @fmcgbasket each day, against the same day a month earlier. Data to ${niceY(e)}.`;
+  $('#folSub').textContent=`People who followed @fmcgbasket each day (${span(r.a,r.b)}). Data to ${niceY(e)}.`;
+  const leg=$('#folCmpLeg'); if(leg) leg.hidden = r.cmp==='off';
   const box=$('#folStats'); box.replaceChildren();
-  const all=folSum(a,e); const days=[]; for(let d=dnum(a);d<=dnum(e);d++) days.push(dstr(d));
+  const all=folSum(r.a,r.b);
+  const prv=r.cmp!=='off'? folSum(r.pa,r.pb) : null;
+  const days=[]; for(let d=dnum(r.a);d<=dnum(r.b);d++) days.push(dstr(d));
   let best=days[0]; days.forEach(d=>{ if((FOL[d]||0)>(FOL[best]||0)) best=d; });
   const yr=folSum(e.slice(0,4)+'-01-01',e);
-  const stat=(v,l,chg)=>{ const s=el('div','stat'); const b=el('b'); const n=el('strong',null,'0'); b.append(n); if(chg!==undefined){ b.append(el('span','chip '+cls(chg),pctTxt(chg))); } s.append(b, el('span',null,l)); box.append(s); countTo(n,v); };
+  const stat=(v,l,chg)=>{ const s=el('div','stat'); const b=el('b'); const n=el('strong',null,'0'); b.append(n); if(chg!=null){ b.append(el('span','chip '+cls(chg),pctTxt(chg))); } s.append(b, el('span',null,l)); box.append(s); countTo(n,v); };
   stat(FOLLOWS.total, `Instagram followers in total (${nice(FOLLOWS.totalAt)})`);
-  if(fp) stat(fp.c, `new since ${nice(state.start)}${fp.clipped?' (to '+nice(fp.end)+')':''}, vs ${fmt0(fp.p)} a month earlier`, pct(fp.c,fp.p));
-  stat(all.n?all.s/all.n:0, `new per day, ${span(a,e)}`);
+  stat(all.s, `new in ${span(r.a,r.b)}`+(prv&&prv.n?`, vs ${fmt0(prv.s)} (${span(r.pa,r.pb)})`:''), prv&&prv.n?pct(all.s,prv.s):null);
+  stat(all.n?all.s/all.n:0, `new per day, ${span(r.a,r.b)}`, prv&&prv.n?pct(all.s/all.n,prv.s/prv.n):null);
   stat(FOL[best]||0, `best day: ${niceY(best)}`);
   stat(yr.s, `new followers in ${e.slice(0,4)} so far`);
-  const prevOf=d=>{ const v=FOL[shiftMonth(d,-1)]; return v==null?null:v; };
+  const shiftF = r.cmp==='prev'? (d=>dstr(dnum(d)-r.len)) : (d=>shiftMonth(d,-1));
+  const prevOf=d=>{ if(r.cmp==='off') return null; const v=FOL[shiftF(d)]; return v==null?null:v; };
   const avg=days.map((d,i)=>{ const w=days.slice(Math.max(0,i-6),i+1); return w.reduce((s,x)=>s+(FOL[x]||0),0)/w.length; });
-  const o=baseOpts(); o.plugins={legend:{display:false},tooltip:{callbacks:{title:it=>niceY(days[it[0].dataIndex]),afterBody:it=>{ const d=days[it[0].dataIndex]; const v=FOL[d]||0, pv=prevOf(d); return pv==null?[]:['',`A month earlier (${nice(shiftMonth(d,-1))}): ${pv}`,`Change: ${pctTxt(pct(v,pv))}`]; }}}};
+  const o=baseOpts(); o.plugins={legend:{display:false},tooltip:{callbacks:{title:it=>niceY(days[it[0].dataIndex]),afterBody:it=>{ const d=days[it[0].dataIndex]; const v=FOL[d]||0, pv=prevOf(d); return pv==null?[]:['',`${r.cmp==='prev'?'Previous period':'A month earlier'} (${nice(shiftF(d))}): ${pv}`,`Change: ${pctTxt(pct(v,pv))}`]; }}}};
   o.scales.x.ticks={...(o.scales.x.ticks||{}),maxTicksLimit:12,autoSkip:true};
   const sm=state.start;
-  mkChart('fChart',{data:{labels:days.map(nice),datasets:[
+  const fds=[
     {type:'bar',label:'New followers',data:days.map(d=>FOL[d]||0),borderRadius:4,maxBarThickness:22,order:2,backgroundColor:(c)=>{ const d=days[c.dataIndex]; return d>=sm? grad(c.chart.ctx,'#E1306C','#F77737') : 'rgba(225,48,108,.35)'; }},
-    {type:'line',label:'Same day a month earlier',data:days.map(prevOf),borderColor:'rgba(255,255,255,.55)',borderDash:[5,4],borderWidth:1.5,pointRadius:0,tension:.3,order:1},
-    {type:'line',label:'7-day average',data:avg,borderColor:'#C6F36B',borderWidth:2.2,pointRadius:0,tension:.35,order:0}]},options:o});
+    {type:'line',label:'7-day average',data:avg,borderColor:'#C6F36B',borderWidth:2.2,pointRadius:0,tension:.35,order:0}
+  ];
+  if(r.cmp!=='off') fds.splice(1,0,{type:'line',label:r.cmp==='prev'?'Previous period':'Same day a month earlier',data:days.map(prevOf),borderColor:'rgba(255,255,255,.55)',borderDash:[5,4],borderWidth:1.5,pointRadius:0,tension:.3,order:1,spanGaps:true});
+  mkChart('fChart',{data:{labels:days.map(nice),datasets:fds},options:o});
   $('#fNote').textContent=`Brighter bars are from your start date (${nice(sm)}) on. The total is the follower count shown on Instagram; the daily numbers are new follows only, without unfollows, so they don't add up to the total.`;
 }
 function renderPace(hi){
@@ -846,12 +1298,14 @@ function renderKPIs(hi){
 }
 
 function renderPairs(hi, kind){
+  const cw=$('#cmpBarWrap'); if(cw){ cw.hidden = state.mode!=='custom'; if(!cw.hidden){ $$('#cmpBar .seg').forEach(segPill); } }
   const P=pairs(state.start,hi);
-  const titles={blocks:'Month blocks from the '+ordinal(+state.start.slice(8)), same:'Same dates last month', calendar:'Calendar months'};
+  const titles={blocks:'Month blocks from the '+ordinal(+state.start.slice(8)), same:'Same dates last month', calendar:'Calendar months', custom:'Custom date comparison'};
   $('#cmpTitle').textContent=titles[state.mode];
   const sub={blocks:`Each block runs from the ${ordinal(+state.start.slice(8))} of one month to the day before the ${ordinal(+state.start.slice(8))} of the next, compared with the block a month earlier.`,
              same:`${span(state.start,hi)} compared with the same dates one month earlier.`,
-             calendar:'Each calendar month compared with the month before. The current month is compared day for day.'}[state.mode];
+             calendar:'Each calendar month compared with the month before. The current month is compared day for day.',
+             custom:'Pick any date range below and compare it against the previous period or the same dates a month earlier.'}[state.mode];
   $('#cmpSub').textContent=sub;
   const box=$('#pairs');
   const build=()=>{
@@ -892,32 +1346,36 @@ function months(lo,hi){
 }
 function tableHead(t, cols){ t.replaceChildren(); const th=el('thead'); const tr=el('tr'); cols.forEach(c=>tr.append(el('th',null,c))); th.append(tr); t.append(th); const tb=el('tbody'); t.append(tb); return tb; }
 function renderMonthly(lo,hi){
-  const ms=months(lo,hi).map(m=>({...m,...agg(m.a,m.b)}));
+  const r=resolveBar('mon',lo,hi);
+  const allMs=months(lo,hi).map(m=>({...m,...agg(m.a,m.b)}));
+  allMs.forEach((m,i)=>m.prev=allMs[i-1]||null);
+  const ms=allMs.filter(m=>m.b>=r.a && m.a<=r.b);
+  if(!ms.length) return;
   const hasAds=ms.some(m=>m.adDays); const sk=state.start.slice(0,7);
   const last=ms[ms.length-1];
   $('#monthSub').textContent=`${ms[0].long} to ${last.long}. Highlighted rows are from your start month on.`;
   let note='';
-  if (last.partial && ms.length>1){ const pb=shiftMonth(last.b,-1), pa=pb.slice(0,8)+'01'; const p=agg(pa,pb);
+  if (last.partial && last.prev){ const pb=shiftMonth(last.b,-1), pa=pb.slice(0,8)+'01'; const p=agg(pa,pb);
     note=`${MONL[+last.b.slice(5,7)-1]} is still running. Day for day, ${span(last.a,last.b)} has AED ${fmt0(last.sales)} from ${last.orders} orders, against AED ${fmt0(p.sales)} from ${p.orders} orders on ${span(pa,pb)} (${pctTxt(pct(last.sales,p.sales))} sales).`; }
   if (ms[0].startPartial) note+=` ${ms[0].long} starts on ${nice(ms[0].a)}, when the data starts.`;
   const fe=folEnd(); if(fe&&fe<hi) note+=` * Instagram followers are counted to ${nice(fe)}.`;
   $('#mNote').textContent=note;
   const tb=tableHead($('#mTable'),['Month','Days','Sales (AED)','vs prev','Orders','Avg order','Sales / day','Customers','New','Voided','IG followers','vs prev'].concat(hasAds?['Ad spend','Sales / 1 AED ads']:[]));
-  ms.forEach((m,i)=>{ const p=ms[i-1]; const tr=el('tr',m.key>=sk?'hl':''); const ch=p?pct(m.perday,p.perday):null;
+  ms.forEach(m=>{ const p=m.prev; const tr=el('tr',m.key>=sk?'hl':''); const ch=r.cmp!=='off'&&p?pct(m.perday,p.perday):null;
     const c1=el('td',null,m.long); if(m.partial) c1.append(el('span','tag','to '+nice(m.b))); tr.append(c1);
     tr.append(el('td',null,m.days), el('td',null,fmt0(m.sales))); const t3=el('td'); t3.append(el('span','chip '+cls(ch),pctTxt(ch))); tr.append(t3);
     tr.append(el('td',null,fmt0(m.orders)), el('td',null,fmt2(m.aov))); const pd=el('td',m.perday>=TARGET?'good':'',fmt0(m.perday)); tr.append(pd);
     tr.append(el('td',null,fmt0(m.customers)), el('td',null,fmt0(m.newc)), el('td',null,fmt0(m.voids)));
-    const fc=m.folDays&&p&&p.folDays?pct(m.fol/m.folDays,p.fol/p.folDays):null; tr.append(el('td',null,m.folDays?fmt0(m.fol)+(m.folDays<m.days?' *':''):'—')); const tf=el('td'); tf.append(el('span','chip '+cls(fc),pctTxt(fc))); tr.append(tf);
+    const fc=r.cmp!=='off'&&m.folDays&&p&&p.folDays?pct(m.fol/m.folDays,p.fol/p.folDays):null; tr.append(el('td',null,m.folDays?fmt0(m.fol)+(m.folDays<m.days?' *':''):'—')); const tf=el('td'); tf.append(el('span','chip '+cls(fc),pctTxt(fc))); tr.append(tf);
     if(hasAds){ tr.append(el('td',null,m.adDays?fmt0(m.ads):'—'), el('td',null,m.adDays&&m.ads?fmt2(m.sales/m.ads):'—')); }
     tb.append(tr); });
-  const met=state.mMetric; const val=m=>met==='sales'?m.sales:met==='orders'?m.orders:met==='customers'?m.customers:met==='followers'?(m.folDays?m.fol:null):m.perday;
+  const met=state.mMetric; const val=m=>!m?null:met==='sales'?m.sales:met==='orders'?m.orders:met==='customers'?m.customers:met==='followers'?(m.folDays?m.fol:null):m.perday;
   const lab={sales:'Sales (AED)',orders:'Orders',customers:'Customers',perday:'Sales per day (AED)',followers:'New IG followers'}[met];
   const ds=[{type:'bar',label:lab,data:ms.map(val),borderRadius:10,borderSkipped:false,maxBarThickness:64,order:2,
     backgroundColor:(c)=>{ const m=ms[c.dataIndex]; if(!m) return '#1FA36A'; if(met==='followers') return m.key>=sk ? grad(c.chart.ctx,'#E1306C','#F77737') : 'rgba(225,48,108,.3)'; return m.key>=sk ? grad(c.chart.ctx,'#1FA36A','#3DDC97') : 'rgba(255,255,255,.14)'; }}];
-  if (met==='followers') ds.push({type:'line',label:'Month before',data:ms.map((m,i)=>i&&ms[i-1].folDays?ms[i-1].fol:null),borderColor:'rgba(255,255,255,.6)',backgroundColor:'rgba(255,255,255,.6)',borderDash:[6,5],borderWidth:2,tension:.3,pointRadius:3,order:0});
+  if (r.cmp!=='off') ds.push({type:'line',label:'Previous month',data:ms.map(m=>val(m.prev)),borderColor:'rgba(255,255,255,.6)',backgroundColor:'rgba(255,255,255,.6)',borderDash:[6,5],borderWidth:2,tension:.3,pointRadius:3,order:0,spanGaps:true});
   if (met==='customers') ds.push({type:'bar',label:'New customers',data:ms.map(m=>m.newc),backgroundColor:'#FF9F5A',borderRadius:10,maxBarThickness:64,order:1});
-  const o=baseOpts(); o.plugins={legend:{display:met==='customers'||met==='followers'},target:{value:met==='perday'?TARGET:null},tooltip:{callbacks:{title:it=>ms[it[0].dataIndex].long+(ms[it[0].dataIndex].partial?' (so far)':''),afterBody:it=>{const m=ms[it[0].dataIndex];return ['',`Sales: AED ${fmt0(m.sales)}`,`Orders: ${fmt0(m.orders)}`,`Customers: ${fmt0(m.customers)} (${fmt0(m.newc)} new)`].concat(m.folDays?[`New IG followers: ${fmt0(m.fol)}`+(m.folDays<m.days?` (${m.folDays} days)`:'')]:[]);}}}};
+  const o=baseOpts(); o.plugins={legend:{display:ds.length>1},target:{value:met==='perday'?TARGET:null},tooltip:{callbacks:{title:it=>ms[it[0].dataIndex].long+(ms[it[0].dataIndex].partial?' (so far)':''),afterBody:it=>{const m=ms[it[0].dataIndex];return ['',`Sales: AED ${fmt0(m.sales)}`,`Orders: ${fmt0(m.orders)}`,`Customers: ${fmt0(m.customers)} (${fmt0(m.newc)} new)`].concat(m.folDays?[`New IG followers: ${fmt0(m.fol)}`+(m.folDays<m.days?` (${m.folDays} days)`:'')]:[]);}}}};
   mkChart('mChart',{data:{labels:ms.map(m=>m.label+(m.partial?'*':'')),datasets:ds},options:o});
 }
 
@@ -927,38 +1385,642 @@ function weeks(lo,hi){
   return out;
 }
 function renderWeekly(lo,hi){
-  let ws=weeks(lo,hi).map(w=>({...w,...agg(w.a,w.b)})); ws.forEach((w,i)=>w.prev=ws[i-1]);
-  if (state.wRange==='8') ws=ws.slice(-8); else if (state.wRange==='oct') ws=ws.filter(w=>w.b>='2026-10-01');
+  const r=resolveBar('wk',lo,hi);
+  const allWs=weeks(lo,hi).map(w=>({...w,...agg(w.a,w.b)}));
+  allWs.forEach((w,i)=>{ w.prev=allWs[i-1]||null; w.mprev=allWs[i-4]||null; });
+  const ws=allWs.filter(w=>w.b>=r.a && w.a<=r.b);
+  if(!ws.length) return;
   const hasAds=ws.some(w=>w.adDays); const ji=ws.findIndex(w=>w.a<=state.start&&state.start<=w.b);
-  const tb=tableHead($('#wTable'),['Week','Days','Sales (AED)','vs prev week','Orders','Avg order','Sales / day','Customers','New','Voided','IG followers','vs prev week'].concat(hasAds?['Ad spend','Sales / 1 AED ads']:[]));
-  [...ws].reverse().forEach(w=>{ const tr=el('tr',w.b>=state.start?'hl':''); const ch=w.prev?pct(w.perday,w.prev.perday):null;
+  const cmpLbl=r.cmp==='month'?'vs 4 wks ago':'vs prev week';
+  const tb=tableHead($('#wTable'),['Week','Days','Sales (AED)',cmpLbl,'Orders','Avg order','Sales / day','Customers','New','Voided','IG followers',cmpLbl].concat(hasAds?['Ad spend','Sales / 1 AED ads']:[]));
+  const refOf=w=>r.cmp==='prev'?w.prev:r.cmp==='month'?w.mprev:null;
+  [...ws].reverse().forEach(w=>{ const ref=refOf(w); const tr=el('tr',w.b>=state.start?'hl':''); const ch=ref?pct(w.perday,ref.perday):null;
     const c1=el('td',null,w.label); if(w.partial) c1.append(el('span','tag',w.days+' days')); tr.append(c1);
     tr.append(el('td',null,w.days), el('td',null,fmt0(w.sales))); const t3=el('td'); t3.append(el('span','chip '+cls(ch),pctTxt(ch))); tr.append(t3);
     tr.append(el('td',null,fmt0(w.orders)), el('td',null,fmt2(w.aov)), el('td',w.perday>=TARGET?'good':'',fmt0(w.perday)), el('td',null,fmt0(w.customers)), el('td',null,fmt0(w.newc)), el('td',null,fmt0(w.voids)));
-    const fc=w.folDays&&w.prev&&w.prev.folDays?pct(w.fol/w.folDays,w.prev.fol/w.prev.folDays):null; tr.append(el('td',null,w.folDays?fmt0(w.fol)+(w.folDays<w.days?' *':''):'—')); const tf=el('td'); tf.append(el('span','chip '+cls(fc),pctTxt(fc))); tr.append(tf);
+    const fc=w.folDays&&ref&&ref.folDays?pct(w.fol/w.folDays,ref.fol/ref.folDays):null; tr.append(el('td',null,w.folDays?fmt0(w.fol)+(w.folDays<w.days?' *':''):'—')); const tf=el('td'); tf.append(el('span','chip '+cls(fc),pctTxt(fc))); tr.append(tf);
     if(hasAds){ tr.append(el('td',null,w.adDays?fmt0(w.ads):'—'), el('td',null,w.adDays&&w.ads?fmt2(w.sales/w.ads):'—')); }
     tb.append(tr); });
-  const met=state.wMetric; const val=w=>met==='sales'?w.sales:met==='orders'?w.orders:met==='customers'?w.customers:met==='followers'?(w.folDays?w.fol:null):w.aov;
+  const met=state.wMetric; const val=w=>!w?null:met==='sales'?w.sales:met==='orders'?w.orders:met==='customers'?w.customers:met==='followers'?(w.folDays?w.fol:null):w.aov;
   const lab={sales:'Sales (AED)',orders:'Orders',customers:'Customers',aov:'Avg order (AED)',followers:'New IG followers'}[met];
   const ds=[{type:'bar',label:lab,data:ws.map(val),borderRadius:8,borderSkipped:false,maxBarThickness:46,order:2,
     backgroundColor:(c)=>{ const w=ws[c.dataIndex]; if(!w) return '#1FA36A'; if(met==='followers') return w.folDays<w.days?'rgba(225,48,108,.35)':(w.b>=state.start?grad(c.chart.ctx,'#E1306C','#F77737'):'rgba(225,48,108,.3)'); if(w.partial) return 'rgba(61,220,151,.3)'; return w.b>=state.start? grad(c.chart.ctx,'#1FA36A','#3DDC97') : 'rgba(255,255,255,.14)'; }}];
   if (met==='sales'&&hasAds) ds.push({type:'bar',label:'Meta ad spend (AED)',data:ws.map(w=>w.adDays?w.ads:null),backgroundColor:'#FF9F5A',borderRadius:8,maxBarThickness:46,order:1});
-  if (met==='followers') ds.push({type:'line',label:'Same week a month earlier',data:ws.map(w=>{ const f=folSum(shiftMonth(w.a,-1),dstr(dnum(shiftMonth(w.a,-1))+Math.max(w.folDays,1)-1)); return w.folDays&&f.n?f.s:null; }),borderColor:'rgba(255,255,255,.6)',backgroundColor:'rgba(255,255,255,.6)',borderDash:[6,5],borderWidth:2,tension:.3,pointRadius:3,order:0});
+  if (r.cmp!=='off') ds.push({type:'line',label:r.cmp==='prev'?'Previous week':'4 weeks earlier',data:ws.map(w=>val(refOf(w))),borderColor:'rgba(255,255,255,.6)',backgroundColor:'rgba(255,255,255,.6)',borderDash:[6,5],borderWidth:2,tension:.3,pointRadius:3,order:0,spanGaps:true});
   if (met==='customers') ds.push({type:'line',label:'New customers',data:ws.map(w=>w.newc),borderColor:'#FF9F5A',backgroundColor:'#FF9F5A',tension:.35,pointRadius:3,order:0});
   const o=baseOpts(); o.plugins={legend:{display:ds.length>1},marker:{index:ji,label:nice(state.start)},tooltip:{callbacks:{title:it=>{const w=ws[it[0].dataIndex];return w.label+(w.partial?` (${w.days} days)`:'');},afterBody:it=>{const w=ws[it[0].dataIndex];return ['',`Sales: AED ${fmt0(w.sales)}`,`Orders: ${w.orders}`,`Customers: ${w.customers} (${w.newc} new)`].concat(w.folDays?[`New IG followers: ${fmt0(w.fol)}`+(w.folDays<w.days?` (${w.folDays} days)`:'')]:[]);}}}};
   mkChart('wChart',{data:{labels:ws.map(w=>w.short),datasets:ds},options:o});
 }
 
 function renderCustomers(hi){
-  const c=agg(state.start,hi);
-  $('#custTitle').textContent='Customers since '+nice(state.start);
+  const [lo]=range(); const r=resolveBar('cust',lo,hi);
+  const c=agg(r.a,r.b);
+  const p=(r.cmp!=='off'&&r.pb>=lo)? agg(r.pa,r.pb) : null;
+  const namedRev=c.newRev+c.retRev;
+  const newShare=namedRev? (c.newRev/namedRev*100) : 0;
+  const retShare=namedRev? (c.retRev/namedRev*100) : 0;
+  $('#custTitle').textContent='Customers · '+span(r.a,r.b);
   const box=$('#custStats'); box.replaceChildren();
-  [[c.customers,'customers ordered'],[c.newc,'were new'],[c.ret,'had ordered before'],[c.repeat,'ordered twice or more'],[c.blank,'orders had no name (not counted)']].forEach(([v,l])=>{ const s=el('div','stat'); const b=el('b',null,'0'); s.append(b, el('span',null,l)); box.append(s); countTo(b,v); });
-  const ws=weeks(state.start,hi).map(w=>({...w,...agg(w.a,w.b)}));
-  const o=baseOpts(); o.scales.x.stacked=true; o.scales.y.stacked=true; o.plugins={tooltip:{callbacks:{title:it=>ws[it[0].dataIndex].label}}};
-  mkChart('cChart',{type:'bar',data:{labels:ws.map(w=>w.short),datasets:[
-    {label:'New customers',data:ws.map(w=>w.newc),backgroundColor:'#FF9F5A',borderRadius:6,maxBarThickness:56},
-    {label:'Returning customers',data:ws.map(w=>w.ret),backgroundColor:'#1FA36A',borderRadius:6,maxBarThickness:56}]},options:o});
+  const addS=(val,lbl,chg,pre='')=>{ const s=el('div','stat'); const b=el('b'); b.append(document.createTextNode(pre+fmt0(val)));
+    if(chg!=null) b.append(el('span','chip '+cls(chg),pctTxt(chg)));
+    s.append(b, el('span',null,lbl)); box.append(s); };
+  const actShare=namedRev?(c.actRev/namedRev*100):0, reactShare=namedRev?(c.reactRev/namedRev*100):0;
+  addS(c.customers,'customers ordered', p?pct(c.customers,p.customers):null);
+  addS(c.newc,`new buyers · AED ${fmt0(c.newRev)} (${newShare.toFixed(0)}%)`, p?pct(c.newc,p.newc):null);
+  addS(c.actc,`active returning · AED ${fmt0(c.actRev)} (${actShare.toFixed(0)}%)`, p?pct(c.actc,p.actc):null);
+  addS(c.reactc,`reactivated (60d+ dormant) · AED ${fmt0(c.reactRev)} (${reactShare.toFixed(0)}%)`, p&&p.reactc?pct(c.reactc,p.reactc):null);
+  addS(c.repeat,'ordered twice or more', p?pct(c.repeat,p.repeat):null);
+  const shiftW = r.cmp==='prev'? (d=>dstr(dnum(d)-r.len)) : (d=>shiftMonth(d,-1));
+  const ws=weeks(r.a,r.b).map(w=>{
+    const curW=agg(w.a,w.b);
+    let cmpW=null;
+    if(r.cmp!=='off'){ const pa=shiftW(w.a), pb=shiftW(w.b); if(pb>=lo) cmpW=agg(pa,pb); }
+    return {...w,...curW,cmpW};
+  });
+  const o=baseOpts(); o.scales.x.stacked=true; o.scales.y.stacked=true;
+  const m=state.cMode||'count';
+  if(m==='share'){ o.scales.y.max=100; o.scales.y.ticks={callback:v=>v+'%'}; }
+  o.plugins={tooltip:{callbacks:{title:it=>ws[it[0].dataIndex].label,label:ctx=>{
+    if(ctx.raw==null) return `${ctx.dataset.label}: —`;
+    if(m==='count') return `${ctx.dataset.label}: ${fmt0(ctx.raw)}`;
+    if(m==='rev') return `${ctx.dataset.label}: AED ${fmt0(ctx.raw)}`;
+    return `${ctx.dataset.label}: ${(+ctx.raw).toFixed(1)}%`;
+  }}}};
+  const dNew = m==='count'? ws.map(w=>w.newc) : m==='rev'? ws.map(w=>w.newRev) : ws.map(w=>{ const t=w.newRev+w.retRev; return t? +(w.newRev/t*100).toFixed(1):0; });
+  const dAct = m==='count'? ws.map(w=>w.actc) : m==='rev'? ws.map(w=>w.actRev) : ws.map(w=>{ const t=w.newRev+w.retRev; return t? +(w.actRev/t*100).toFixed(1):0; });
+  const dRea = m==='count'? ws.map(w=>w.reactc) : m==='rev'? ws.map(w=>w.reactRev) : ws.map(w=>{ const t=w.newRev+w.retRev; return t? +(w.reactRev/t*100).toFixed(1):0; });
+  const ds=[
+    {type:'bar',label:m==='count'?'New':'New revenue',data:dNew,backgroundColor:'#FF9F5A',borderRadius:6,maxBarThickness:56,stack:'s1',order:2},
+    {type:'bar',label:m==='count'?'Active returning':'Active returning rev',data:dAct,backgroundColor:'#1FA36A',borderRadius:6,maxBarThickness:56,stack:'s1',order:2},
+    {type:'bar',label:m==='count'?'Reactivated (60d+)':'Reactivated rev (60d+)',data:dRea,backgroundColor:'#8F7CFF',borderRadius:6,maxBarThickness:56,stack:'s1',order:2}
+  ];
+  if(r.cmp!=='off'){
+    const dCmp=ws.map(w=>{ if(!w.cmpW) return null; if(m==='count') return w.cmpW.customers; if(m==='rev') return w.cmpW.newRev+w.cmpW.retRev; const t=w.cmpW.newRev+w.cmpW.retRev; return t? +(w.cmpW.retRev/t*100).toFixed(1):null; });
+    ds.push({type:'line',label:m==='share'?'Comparison returning %':(r.cmp==='prev'?'Previous period total':'Month before total'),data:dCmp,borderColor:'rgba(255,255,255,.65)',backgroundColor:'rgba(255,255,255,.65)',borderDash:[6,5],borderWidth:2,pointRadius:3,tension:.3,order:0,spanGaps:true});
+  }
+  mkChart('cChart',{data:{labels:ws.map(w=>w.short),datasets:ds},options:o});
+}
+
+function renderRetention(lo,hi){
+  const rb=resolveBar('ret',lo,hi);
+  const hiN=dnum(hi), aN=dnum(rb.a), bN=dnum(rb.b);
+  const hasCmp=rb.cmp!=='off' && rb.pb && rb.pb>=lo;
+  const paN=hasCmp?dnum(rb.pa):null, pbN=hasCmp?dnum(rb.pb):null;
+  // Build customer histories up to hi (for cohort repeat) and up to bN / pbN (for RFM)
+  const byC={};
+  for(const o of ORDERS){
+    if(o.v||!o.c) continue;
+    const n=dnum(o.d);
+    if(!byC[o.c]) byC[o.c]={dates:[],orders:0,rev:0,last:n,first:n};
+    const r=byC[o.c]; r.dates.push(n); r.orders++; r.rev+=o.t;
+    if(n>r.last) r.last=n; if(n<r.first) r.first=n;
+  }
+  const allCusts=Object.values(byC);
+  allCusts.forEach(r=>r.dates.sort((a,b)=>a-b));
+  const evalCohort=(fromN,toN)=>{
+    const sub=allCusts.filter(r=>r.first>=fromN && r.first<=toN);
+    const gaps=[]; let e30=0,r30=0,e60=0,r60=0,e90=0,r90=0,totR=0;
+    for(const r of sub){
+      const has2=r.dates.length>1; if(has2) totR++;
+      const g=has2?(r.dates[1]-r.dates[0]):null; if(g!=null) gaps.push(g);
+      if(hiN-r.first>=30){ e30++; if(g!=null&&g<=30) r30++; }
+      if(hiN-r.first>=60){ e60++; if(g!=null&&g<=60) r60++; }
+      if(hiN-r.first>=90){ e90++; if(g!=null&&g<=90) r90++; }
+    }
+    gaps.sort((a,b)=>a-b);
+    return {n:sub.length,gaps,med:gaps.length?gaps[Math.floor(gaps.length/2)]:null,avg:gaps.length?gaps.reduce((a,b)=>a+b,0)/gaps.length:null,
+      r30:e30?r30/e30*100:null,e30,c30:r30, r60:e60?r60/e60*100:null,e60,c60:r60, r90:e90?r90/e90*100:null,e90,c90:r90,
+      overall:sub.length?totR/sub.length*100:null,totR};
+  };
+  const curC=evalCohort(aN,bN), prvC=hasCmp?evalCohort(paN,pbN):null;
+  const call=$('#retCallout');
+  if(curC.med!=null){
+    const winStart=Math.max(3, curC.med-3), winEnd=curC.med+3;
+    call.innerHTML=`<span>⏱️</span><div>For customers acquired in <b>${span(rb.a,rb.b)}</b>, half of repeat buyers place their 2nd order within <b>${curC.med} days</b> (avg ${curC.avg.toFixed(1)} days). Trigger your WhatsApp / email 2nd-order reminder around <b>Day ${winStart}–${winEnd}</b>.</div>`;
+  } else {
+    call.textContent=`Not enough repeat-order history yet for customers acquired in ${span(rb.a,rb.b)}.`;
+  }
+  const rBox=$('#retStats'); rBox.replaceChildren();
+  const rCard=(v,l,chg,goodUp=true)=>{ const s=el('div','stat'); const b=el('b'); b.append(document.createTextNode(v));
+    if(chg!=null) b.append(el('span','chip '+cls(chg,goodUp),pctTxt(chg)));
+    s.append(b, el('span',null,l)); rBox.append(s); };
+  rCard(curC.med!=null? curC.med+' days':'—', 'median time to 2nd order', prvC&&curC.med!=null&&prvC.med?pct(curC.med,prvC.med):null, false);
+  rCard(curC.r30!=null? curC.r30.toFixed(1)+'%':'—', `30-day 2nd-order rate (${curC.c30}/${curC.e30})`, prvC&&curC.r30!=null&&prvC.r30?pct(curC.r30,prvC.r30):null);
+  rCard(curC.r60!=null? curC.r60.toFixed(1)+'%':'—', `60-day 2nd-order rate (${curC.c60}/${curC.e60})`, prvC&&curC.r60!=null&&prvC.r60?pct(curC.r60,prvC.r60):null);
+  rCard(curC.r90!=null? curC.r90.toFixed(1)+'%':'—', `90-day 2nd-order rate (${curC.c90}/${curC.e90})`, prvC&&curC.r90!=null&&prvC.r90?pct(curC.r90,prvC.r90):null);
+  rCard(curC.overall!=null? curC.overall.toFixed(1)+'%':'—', `overall repeat rate (${fmt0(curC.totR)}/${fmt0(curC.n)})`, prvC&&curC.overall!=null&&prvC.overall?pct(curC.overall,prvC.overall):null);
+
+  // Days-to-2nd-order histogram
+  const bks=[['0–7d',0,7],['8–14d',8,14],['15–21d',15,21],['22–30d',22,30],['31–45d',31,45],['46–60d',46,60],['61–90d',61,90],['90d+',91,99999]];
+  const counts=bks.map(([,a,b])=>curC.gaps.filter(g=>g>=a&&g<=b).length);
+  const rds=[{type:'bar',label:'2nd orders',data:counts,borderRadius:8,maxBarThickness:54,order:2,backgroundColor:(c)=>grad(c.chart.ctx,'#1FA36A','#3DDC97')}];
+  if(prvC && prvC.gaps.length){
+    rds.push({type:'line',label:rb.cmp==='prev'?'Previous period':'Month before',data:bks.map(([,a,b])=>prvC.gaps.filter(g=>g>=a&&g<=b).length),borderColor:'rgba(255,255,255,.65)',backgroundColor:'rgba(255,255,255,.65)',borderDash:[6,5],borderWidth:2,pointRadius:3,tension:.3,order:0});
+  }
+  const ro=baseOpts(); ro.plugins={legend:{display:rds.length>1},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.raw} customers`}}};
+  mkChart('rChart',{data:{labels:bks.map(x=>x[0]),datasets:rds},options:ro});
+
+  // RFM Quick-Buckets as of date bN (vs pbN when comparing)
+  const buildRFM=(asOfN)=>{
+    const m={};
+    for(const o of ORDERS){ if(o.v||!o.c) continue; const n=dnum(o.d); if(n>asOfN) continue;
+      if(!m[o.c]) m[o.c]={orders:0,rev:0,last:n}; m[o.c].orders++; m[o.c].rev+=o.t; if(n>m[o.c].last) m[o.c].last=n; }
+    const s={champ:{n:0,rev:0},active:{n:0,rev:0},once:{n:0,rev:0},lapse:{n:0,rev:0,rep:0}};
+    const list=Object.values(m);
+    for(const r of list){
+      const rec=asOfN-r.last;
+      if(r.orders>=4 && rec<=30){ s.champ.n++; s.champ.rev+=r.rev; }
+      else if(r.orders>=2 && rec<=45){ s.active.n++; s.active.rev+=r.rev; }
+      else if(r.orders===1 && rec<=45){ s.once.n++; s.once.rev+=r.rev; }
+      else { s.lapse.n++; s.lapse.rev+=r.rev; if(r.orders>=2) s.lapse.rep++; }
+    }
+    return {s, totN:list.length||1, totR:list.reduce((a,x)=>a+x.rev,0)||1};
+  };
+  const rfmCur=buildRFM(bN), rfmPrv=hasCmp?buildRFM(pbN):null;
+  const metaRFM=[
+    ['champ','Champions','4+ orders & active in last 30d','VIP early access, referral code & Meta Lookalike seed',true],
+    ['active','Active Repeat','2+ orders & active in last 45d','Cross-sell bundles & 3rd/5th order loyalty perk',true],
+    ['once','One-Time Buyers','1 order in last 45d',`Send 2nd-order reminder around Day ${curC.med!=null?Math.max(3,curC.med-2):14}`,true],
+    ['lapse','Lapsing (45+ days)','No order in over 45 days','Win-back WhatsApp/email with AED 15–20 comeback offer',false]
+  ];
+  const rg=$('#rfmGrid'); rg.replaceChildren();
+  metaRFM.forEach(([k,name,desc,act,goodUp])=>{
+    const s=rfmCur.s[k], sp=rfmPrv?rfmPrv.s[k]:null;
+    const ch=sp?pct(s.n,sp.n):null;
+    const d=el('div','rfm '+k);
+    const rt=el('div','rt');
+    const pill=el('span','chip '+(ch!=null?cls(ch,goodUp):'flat'), ch!=null?pctTxt(ch):(s.n/rfmCur.totN*100).toFixed(0)+'%');
+    rt.append(el('span',null,name), pill);
+    const extra=k==='lapse'? ` · ${fmt0(s.rep)} were repeat buyers` : '';
+    d.append(rt, el('div','rb',fmt0(s.n)), el('div','rm',`${desc}${extra}`),
+      el('div','rm',`AED ${fmt0(s.rev)} (${(s.rev/rfmCur.totR*100).toFixed(0)}% rev) · Avg LTV AED ${s.n?fmt0(s.rev/s.n):0}`),
+      el('div','ra','Next: '+act));
+    rg.append(d);
+  });
+
+  // Day-of-week heatmap (Mon=0 .. Sun=6)
+  const dm=state.dowMetric||'sales';
+  const names=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const calcDow=(fromN,toN)=>{
+    const dS=[0,0,0,0,0,0,0], dO=[0,0,0,0,0,0,0], dD=[0,0,0,0,0,0,0];
+    for(let n=fromN;n<=toN;n++){ const wd=(new Date(n*864e5).getUTCDay()+6)%7; dD[wd]++; }
+    for(const o of ORDERS){ if(o.v) continue; const n=dnum(o.d); if(n<fromN||n>toN) continue; const wd=(new Date(n*864e5).getUTCDay()+6)%7; dS[wd]+=o.t; dO[wd]++; }
+    const vals=names.map((_,i)=> dm==='sales'? (dD[i]?dS[i]/dD[i]:0) : dm==='orders'? (dD[i]?dO[i]/dD[i]:0) : (dO[i]?dS[i]/dO[i]:0));
+    return {dS,dO,vals,totS:dS.reduce((a,b)=>a+b,0)||1,totO:dO.reduce((a,b)=>a+b,0)||1};
+  };
+  const curD=calcDow(aN,bN), prvD=hasCmp?calcDow(paN,pbN):null;
+  const mx=Math.max(...curD.vals)||1, mn=Math.min(...curD.vals);
+  const peakI=curD.vals.indexOf(mx), lowI=curD.vals.indexOf(mn);
+  $('#dowSub').textContent=`${span(rb.a,rb.b)} · Peak day: ${names[peakI]} · Slowest day: ${names[lowI]}. Shift ad budgets and WhatsApp drops toward peak days.`;
+  const dg=$('#dowGrid'); dg.replaceChildren();
+  names.forEach((nm,i)=>{
+    const t=el('div','dow'+(i===peakI?' peak':''));
+    const ratio=mx>mn? (curD.vals[i]-mn)/(mx-mn) : 0.5;
+    t.style.background=`rgba(61,220,151,${(0.03+ratio*0.18).toFixed(3)})`;
+    const mainTxt = dm==='sales'? 'AED '+fmt0(curD.vals[i]) : dm==='orders'? curD.vals[i].toFixed(1) : 'AED '+fmt2(curD.vals[i]);
+    const subTxt = dm==='sales'? `${fmt0(curD.dO[i])} orders total` : dm==='orders'? `AED ${fmt0(curD.dS[i])} total` : `${curD.dO[i]} orders`;
+    const shareTxt = dm==='aov'? (i===peakI?'Highest AOV':i===lowI?'Lowest AOV':'Avg basket') : ((dm==='sales'?curD.dS[i]/curD.totS:curD.dO[i]/curD.totO)*100).toFixed(1)+'% share';
+    t.append(el('div','dl',nm), el('div','dv',mainTxt), el('div','ds',subTxt), el('span','dp',shareTxt));
+    if(prvD){ const ch=pct(curD.vals[i],prvD.vals[i]); t.append(el('span','dchg '+cls(ch),pctTxt(ch))); }
+    dg.append(t);
+  });
+
+  // Monthly Acquisition Cohort Retention Matrix
+  renderCohorts(lo,hi);
+}
+
+function renderCohorts(lo,hi){
+  const mKey = s => s.slice(0,7);
+  const mIdx = k => (+k.slice(0,4))*12 + (+k.slice(5,7)-1);
+  const allMonths=[]; let curM=lo.slice(0,8)+'01';
+  while(dnum(curM)<=dnum(hi)){ allMonths.push(curM.slice(0,7)); curM=shiftMonth(curM,1); }
+  const maxM=mIdx(allMonths[allMonths.length-1]);
+  const cFirstM={};
+  for(const [c,fn] of Object.entries(FIRST)){ cFirstM[c]=mKey(dstr(fn)); }
+  const coh={};
+  allMonths.forEach(k=>coh[k]={key:k,custs:new Set(),mCusts:{},mRev:{}});
+  for(const o of ORDERS){
+    if(o.v||!o.c) continue;
+    const fk=cFirstM[o.c]; if(!coh[fk]) continue;
+    coh[fk].custs.add(o.c);
+    const diff=mIdx(mKey(o.d)) - mIdx(fk);
+    if(diff<0) continue;
+    if(!coh[fk].mCusts[diff]) coh[fk].mCusts[diff]=new Set();
+    coh[fk].mCusts[diff].add(o.c);
+    coh[fk].mRev[diff]=(coh[fk].mRev[diff]||0)+o.t;
+  }
+  const rows=allMonths.map(k=>coh[k]).filter(x=>x.custs.size>0);
+  const maxOff=Math.min(6, Math.max(1, rows.length-1));
+  const mode=state.cohortMode||'pct';
+  const cols=['Cohort','New buyers'].concat(Array.from({length:maxOff+1},(_,i)=>'M'+i));
+  const tb=tableHead($('#cohortTable'),cols);
+  const maxLtv = Math.max(1, ...rows.map(r=>{ let s=0; for(let i=0;i<=maxOff;i++) s+=(r.mRev[i]||0); return s/r.custs.size; }));
+  rows.forEach(r=>{
+    const tr=el('tr');
+    const lbl=MON[+r.key.slice(5,7)-1]+' '+r.key.slice(0,4);
+    tr.append(el('td',null,lbl), el('td',null,fmt0(r.custs.size)));
+    const elapsed=maxM - mIdx(r.key);
+    let cumRev=0;
+    for(let i=0;i<=maxOff;i++){
+      if(i>elapsed){ tr.append(el('td','c-empty','—')); continue; }
+      cumRev += (r.mRev[i]||0);
+      const td=el('td','c-cell');
+      if(mode==='pct'){
+        const p = r.mCusts[i]? (r.mCusts[i].size/r.custs.size*100) : 0;
+        td.textContent = p.toFixed(0)+'%';
+        const alpha = i===0 ? 0.24 : Math.min(0.45, 0.04 + (p/50)*0.38);
+        td.style.background=`rgba(61,220,151,${alpha.toFixed(3)})`;
+      } else {
+        const ltv = cumRev/r.custs.size;
+        td.textContent = fmt0(ltv);
+        const alpha = Math.min(0.42, 0.05 + (ltv/maxLtv)*0.36);
+        td.style.background=`rgba(143,124,255,${alpha.toFixed(3)})`;
+      }
+      tr.append(td);
+    }
+    tb.append(tr);
+  });
+  $('#cohortNote').textContent = mode==='pct'
+    ? 'M0 = acquisition month (100%). M1, M2, M3 = % of that cohort who reordered in subsequent months. Compare promo months vs regular months to see true buyer quality.'
+    : 'Cumulative AED revenue per acquired customer from M0 through each subsequent month.';
+}
+
+function renderMerch(lo,hi){
+  const r=resolveBar('merch',lo,hi);
+  const aN=dnum(r.a), bN=dnum(r.b);
+  const hasCmp=r.cmp!=='off' && r.pb && r.pb>=lo;
+  const paN=hasCmp?dnum(r.pa):null, pbN=hasCmp?dnum(r.pb):null;
+
+  // 1. Order Value Distribution & Free-Delivery Threshold Optimizer
+  const curO=ORDERS.filter(o=>!o.v && dnum(o.d)>=aN && dnum(o.d)<=bN);
+  const prvO=hasCmp? ORDERS.filter(o=>!o.v && dnum(o.d)>=paN && dnum(o.d)<=pbN) : [];
+  const tots=curO.map(o=>o.t).filter(t=>t>0).sort((a,b)=>a-b);
+  const medAov=tots.length? tots[Math.floor(tots.length/2)] : 0;
+  const autoThresh=medAov? Math.max(50, Math.round((medAov*1.18)/10)*10) : 150;
+  const thresh = ECON.thresh!=null? ECON.thresh : autoThresh;
+  const thIn=$('#threshInput'); if(thIn && document.activeElement!==thIn) thIn.value=thresh;
+
+  const bins=[['<50',0,50],['50–99',50,100],['100–149',100,150],['150–199',150,200],['200–299',200,300],['300+',300,1e9]];
+  const curCnt=bins.map(([,x,y])=>curO.filter(o=>o.t>=x && o.t<y).length);
+  const prvCnt=hasCmp? bins.map(([,x,y])=>prvO.filter(o=>o.t>=x && o.t<y).length) : null;
+  const modI=curCnt.indexOf(Math.max(...curCnt));
+  const below=curO.filter(o=>o.t<thresh);
+  const near=curO.filter(o=>o.t>=thresh*0.75 && o.t<thresh);
+  const nearGap=near.reduce((s,o)=>s+(thresh-o.t),0);
+  const estUplift=(nearGap*0.35) / Math.max(1, r.len) * 30;
+
+  $('#aovSub').textContent=`${span(r.a,r.b)} · ${fmt0(curO.length)} valid orders. Recommended threshold (~18% above median): AED ${fmt0(autoThresh)}.`;
+  $('#aovCallout').innerHTML=`<span>🎯</span><div><b>Threshold opportunity:</b> ${fmt0(near.length)} orders (${curO.length?(near.length/curO.length*100).toFixed(1):0}%) landed between AED ${fmt0(thresh*0.75)} and AED ${fmt0(thresh)}. Nudging just 35% of those baskets up to AED ${fmt0(thresh)} with a cart progress bar or checkout upsell adds ~<b>AED ${fmt0(estUplift)}/month</b> with zero extra ad spend.</div>`;
+  const ab=$('#aovStats'); ab.replaceChildren();
+  const aCard=(v,l)=>{ const s=el('div','stat'); s.append(el('b',null,v), el('span',null,l)); ab.append(s); };
+  aCard('AED '+fmt2(medAov), 'median basket');
+  aCard(bins[modI][0]+' AED', `modal bucket (${curCnt[modI]} orders)`);
+  aCard(curO.length?(below.length/curO.length*100).toFixed(1)+'%':'—', `orders below AED ${fmt0(thresh)} (${below.length})`);
+  aCard(fmt0(near.length), `near-threshold orders (${fmt0(thresh*0.75)}–${fmt0(thresh)} AED)`);
+  aCard('+AED '+fmt0(estUplift), 'est. monthly AOV uplift (35% lift)');
+
+  const ads=[{type:'bar',label:'Orders',data:curCnt,borderRadius:8,maxBarThickness:54,order:2,backgroundColor:(c)=>grad(c.chart.ctx,'#1FA36A','#3DDC97')}];
+  if(prvCnt) ads.push({type:'line',label:r.cmp==='prev'?'Previous period':'Month before',data:prvCnt,borderColor:'rgba(255,255,255,.65)',backgroundColor:'rgba(255,255,255,.65)',borderDash:[6,5],borderWidth:2,pointRadius:3,tension:.3,order:0});
+  const ao=baseOpts(); ao.plugins={legend:{display:ads.length>1},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt0(c.raw)} orders`}}};
+  mkChart('aovChart',{data:{labels:bins.map(x=>x[0]+' AED'),datasets:ads},options:ao});
+
+  // 2. Geo / Delivery-Zone Performance
+  const geoStats=$('#geoStats'); geoStats.replaceChildren();
+  const geoBody=$('#geoBody');
+  const hasGeo=curO.some(o=>o.ar);
+  if(!hasGeo){
+    geoBody.innerHTML=`<div class="empty"><b>No Area / Community column found in ${span(r.a,r.b)}</b>Include an optional <code>Area</code>, <code>Community</code>, <code>Zone</code> or <code>City</code> column in your OpenCart Excel export and drop it at the top to rank Dubai communities by Sales, AOV and Repeat Rate.</div>`;
+  } else {
+    const gm={}; let totRev=0;
+    for(const o of curO){
+      const k=o.ar||'Unknown area'; totRev+=o.t;
+      if(!gm[k]) gm[k]={k,o:0,r:0,c:new Set(),rep:new Set()};
+      gm[k].o++; gm[k].r+=o.t;
+      if(o.c){ gm[k].c.add(o.c); if(CDATES[o.c]&&CDATES[o.c].length>1) gm[k].rep.add(o.c); }
+    }
+    const list=Object.values(gm).sort((a,b)=>b.r-a.r);
+    const gs=(v,l)=>{ const s=el('div','stat'); s.append(el('b',null,v), el('span',null,l)); geoStats.append(s); };
+    gs(fmt0(list.length), 'active delivery zones');
+    if(list[0]) gs(list[0].k, `top zone (${(list[0].r/(totRev||1)*100).toFixed(0)}% rev)`);
+    const tw=el('div','tw'); const t=el('table'); t.style.minWidth='460px';
+    const tb=tableHead(t,['Area / Community','Orders','Sales (AED)','Share','AOV','Repeat %']);
+    list.slice(0,15).forEach(x=>{
+      const tr=el('tr');
+      tr.append(el('td',null,x.k), el('td',null,fmt0(x.o)), el('td',null,fmt0(x.r)), el('td',null,(x.r/(totRev||1)*100).toFixed(1)+'%'), el('td',null,fmt2(x.r/x.o)), el('td',null,x.c.size?(x.rep.size/x.c.size*100).toFixed(0)+'%':'—'));
+      tb.append(tr);
+    });
+    tw.append(t); geoBody.replaceChildren(tw);
+  }
+
+  // 3. Hero-SKU & Gateway Products
+  const skuStats=$('#skuStats'); skuStats.replaceChildren();
+  const skuBody=$('#skuBody');
+  const ordMap=new Map(ORDERS.map(o=>[o.id,o]));
+  // Combine uploaded ITEMS or inline o.pr
+  let lines = ITEMS.length ? ITEMS : ORDERS.filter(o=>o.pr).map(o=>({id:o.id, sku:o.pr, cat:'', qty:1, rev:o.t}));
+  lines = lines.filter(l=>{ const o=ordMap.get(l.id); return o && !o.v && dnum(o.d)>=aN && dnum(o.d)<=bN; });
+  if(!lines.length){
+    skuBody.innerHTML=`<div class="empty"><b>No Product / SKU data loaded yet</b>Either include a <code>Product</code> / <code>SKU</code> column in your order sheet, or drop a line-item export on <code>+ Line-item / SKU export</code> at the top right to uncover which Order #1 products create repeat buyers.</div>`;
+  } else {
+    // Build customer LTV & repeat lookup across all valid orders
+    const cLtv={}, cOrd={}, cFirstId={};
+    for(const o of ORDERS){
+      if(o.v||!o.c) continue;
+      cLtv[o.c]=(cLtv[o.c]||0)+o.t; cOrd[o.c]=(cOrd[o.c]||0)+1;
+      const n=dnum(o.d);
+      if(!cFirstId[o.c] || n<cFirstId[o.c].n) cFirstId[o.c]={id:o.id,n};
+    }
+    const sm={};
+    for(const l of lines){
+      const o=ordMap.get(l.id);
+      if(!sm[l.sku]) sm[l.sku]={sku:l.sku,orders:new Set(),qty:0,rev:0,firstCusts:new Set(),repCusts:new Set(),ltvSum:0};
+      const x=sm[l.sku]; x.orders.add(l.id); x.qty+=l.qty; x.rev+=(l.rev||o.t);
+      if(o.c && cFirstId[o.c] && cFirstId[o.c].id===o.id){
+        if(!x.firstCusts.has(o.c)){ x.firstCusts.add(o.c); x.ltvSum+=(cLtv[o.c]||0); if((cOrd[o.c]||0)>1) x.repCusts.add(o.c); }
+      }
+    }
+    const mode=state.skuMode||'gateway';
+    const arr=Object.values(sm);
+    const sorted = mode==='gateway'
+      ? arr.filter(x=>x.firstCusts.size>0).sort((a,b)=>(b.repCusts.size/b.firstCusts.size - a.repCusts.size/a.firstCusts.size) || (b.firstCusts.size-a.firstCusts.size))
+      : arr.sort((a,b)=>b.rev-a.rev);
+    const ss=(v,l)=>{ const s=el('div','stat'); s.append(el('b',null,v), el('span',null,l)); skuStats.append(s); };
+    ss(fmt0(arr.length), 'unique SKUs sold');
+    if(sorted[0]) ss(sorted[0].sku.slice(0,22), mode==='gateway'?'top gateway SKU':'top revenue SKU');
+    const tw=el('div','tw'); const t=el('table'); t.style.minWidth='460px';
+    if(mode==='gateway'){
+      const tb=tableHead(t,['Gateway Product (Order #1)','1st-Time Buyers','Repeat %','Avg Cust LTV']);
+      sorted.slice(0,12).forEach(x=>{
+        const tr=el('tr');
+        tr.append(el('td',null,x.sku), el('td',null,fmt0(x.firstCusts.size)), el('td','good',(x.repCusts.size/x.firstCusts.size*100).toFixed(0)+'%'), el('td',null,'AED '+fmt0(x.ltvSum/x.firstCusts.size)));
+        tb.append(tr);
+      });
+    } else {
+      const tb=tableHead(t,['Product / SKU','Orders','Qty','Sales (AED)']);
+      sorted.slice(0,12).forEach(x=>{
+        const tr=el('tr');
+        tr.append(el('td',null,x.sku), el('td',null,fmt0(x.orders.size)), el('td',null,fmt0(x.qty)), el('td',null,fmt0(x.rev)));
+        tb.append(tr);
+      });
+    }
+    tw.append(t); skuBody.replaceChildren(tw);
+  }
+}
+
+let LAST_BRIEF_TXT='';
+function renderBrief(lo,hi){
+  const hiN=dnum(hi);
+  const w=state.briefWin||'7';
+  const a = w==='7'? dstr(Math.max(dnum(lo),hiN-6)) : state.start;
+  const b = hi;
+  const len = dnum(b)-dnum(a)+1;
+  const pa = w==='7'? dstr(dnum(a)-len) : shiftMonth(a,-1);
+  const pb = w==='7'? dstr(dnum(a)-1) : shiftMonth(b,-1);
+  const cur=agg(a,b), prv=agg(pa,pb);
+  const sChg=pct(cur.sales,prv.sales), aovChg=pct(cur.aov,prv.aov), newChg=pct(cur.newc,prv.newc);
+  const items=[];
+
+  // 1. Sales pacing vs target
+  const pacePct=cur.perday/TARGET*100;
+  items.push({
+    cls: cur.perday>=TARGET ? 'good' : (sChg!=null&&sChg<0?'warn':''),
+    ic: cur.perday>=TARGET ? '🚀' : '📈',
+    html: `<b>Sales pace (${span(a,b)}):</b> AED ${fmt0(cur.sales)} (${fmt0(cur.perday)}/day, ${pacePct.toFixed(0)}% of AED ${fmt0(TARGET)} target), ${sChg==null?'—':(sChg>=0?'up ':'down ')+Math.abs(sChg).toFixed(1)+'%'} vs ${span(pa,pb)}.`,
+    txt: `Sales (${span(a,b)}): AED ${fmt0(cur.sales)} (${fmt0(cur.perday)}/day, ${pacePct.toFixed(0)}% of target), ${pctTxt(sChg)} vs ${span(pa,pb)}.`
+  });
+
+  // 2. Customer acquisition & reactivation mix
+  const namedRev=cur.newRev+cur.retRev;
+  const newRevPct=namedRev?(cur.newRev/namedRev*100):0;
+  items.push({
+    cls: newChg!=null&&newChg<-15 ? 'warn' : (cur.reactc>0?'good':''),
+    ic: '👥',
+    html: `<b>Buyer mix:</b> ${cur.newc} new (${newRevPct.toFixed(0)}% of named rev, ${pctTxt(newChg)}), ${cur.actc} active returning, and <b>${cur.reactc} reactivated</b> (60d+ dormant, AED ${fmt0(cur.reactRev)}).`,
+    txt: `Buyer mix: ${cur.newc} new (${newRevPct.toFixed(0)}% rev, ${pctTxt(newChg)}), ${cur.actc} active returning, ${cur.reactc} reactivated (AED ${fmt0(cur.reactRev)}).`
+  });
+
+  // 3. AOV & Basket shift
+  items.push({
+    cls: aovChg!=null&&aovChg<-8 ? 'warn' : (aovChg!=null&&aovChg>8?'good':''),
+    ic: '🛒',
+    html: `<b>Basket value:</b> Avg order is AED ${fmt2(cur.aov)} (${pctTxt(aovChg)} vs prior). ${aovChg!=null&&aovChg<-5?'Check if heavy discounts are compressing basket size or raise free-delivery threshold.':'Healthy basket stability—use near-threshold upsells in Basket & Geo below.'}`,
+    txt: `Avg order: AED ${fmt2(cur.aov)} (${pctTxt(aovChg)} vs prior).`
+  });
+
+  // 4. Lapsing repeat buyers opportunity
+  let lapsingRep=0;
+  for(const [c,ds] of Object.entries(CDATES)){ if(ds.length>=2 && (hiN - ds[ds.length-1])>45) lapsingRep++; }
+  if(lapsingRep>0){
+    items.push({
+      cls: 'warn',
+      ic: '🔔',
+      html: `<b>Retention lever:</b> <b>${fmt0(lapsingRep)} past repeat buyers</b> haven't ordered in 45+ days. A targeted WhatsApp/email win-back is your lowest-CAC revenue unlock right now.`,
+      txt: `Retention lever: ${fmt0(lapsingRep)} past repeat buyers haven't ordered in 45+ days — prime win-back list.`
+    });
+  }
+
+  // 5. Meta Ad Fatigue / Efficiency (if uploaded)
+  const adDs=Object.keys(ADS).filter(d=>d>=a&&d<=b);
+  if(adDs.length){
+    const recs=adDs.map(d=>adRec(d));
+    const freqs=recs.map(x=>x.freq).filter(v=>v!=null&&v>0);
+    const af=freqs.length? freqs.reduce((s,v)=>s+v,0)/freqs.length : null;
+    const ncRoas=cur.ads? cur.newRev/cur.ads : null;
+    const cac=cur.newc? cur.ads/cur.newc : null;
+    const isFat=af!=null&&af>=3;
+    items.push({
+      cls: isFat?'alert':'good',
+      ic: isFat?'⚠️':'🎯',
+      html: `<b>Meta Ads (${adDs.length}d):</b> MER ${cur.ads?(cur.sales/cur.ads).toFixed(2)+'x':'—'}, NC-ROAS ${ncRoas?ncRoas.toFixed(2)+'x':'—'}, Blended CAC ${cac?'AED '+fmt2(cac):'—'}${af!=null?`, Freq ${af.toFixed(2)}`:''}.${isFat?' Frequency >3.0 — rotate creatives immediately.':''}`,
+      txt: `Meta Ads (${adDs.length}d): MER ${cur.ads?(cur.sales/cur.ads).toFixed(2)+'x':'—'}, NC-ROAS ${ncRoas?ncRoas.toFixed(2)+'x':'—'}, CAC ${cac?'AED '+fmt2(cac):'—'}${af!=null?', Freq '+af.toFixed(2):''}.`
+    });
+  }
+
+  // 6. GA4 Conversion Rate (if uploaded)
+  const gaDs=Object.keys(GA4).filter(d=>d>=a&&d<=b);
+  if(gaDs.length){
+    let gs=0, go=0; gaDs.forEach(d=>{ gs+=(GA4[d]||0); go+=agg(d,d).orders; });
+    const cr=gs?(go/gs*100):0;
+    items.push({
+      cls: cr>=2?'good':'warn',
+      ic: '◈',
+      html: `<b>Site funnel (GA4):</b> ${fmt0(gs)} sessions converting at <b>${cr.toFixed(2)}%</b> (${go} orders).`,
+      txt: `GA4 Funnel: ${fmt0(gs)} sessions, ${cr.toFixed(2)}% blended conversion rate.`
+    });
+  }
+
+  const list=$('#briefList'); list.replaceChildren();
+  items.forEach(it=>{
+    const d=el('div','bitem '+it.cls);
+    d.innerHTML=`<span class="bic">${it.ic}</span><div>${it.html}</div>`;
+    list.append(d);
+  });
+  LAST_BRIEF_TXT = `FMCG Basket Executive Brief (${span(a,b)} vs ${span(pa,pb)})
+` + items.map(x=>'• '+x.txt).join('
+');
+}
+
+function renderEconomics(lo,hi){
+  const r=resolveBar('econ',lo,hi);
+  const cur=agg(r.a,r.b);
+  const prv=(r.cmp!=='off'&&r.pb>=lo)? agg(r.pa,r.pb) : null;
+  const gm=ECON.gm/100, del=ECON.del;
+  const gp=cur.sales*gm, gpP=prv?prv.sales*gm:null;
+  const delCost=cur.orders*del, delCostP=prv?prv.orders*del:null;
+  const contrib=gp - delCost - cur.ads, contribP=prv?(gpP - delCostP - prv.ads):null;
+  const hasAds=cur.adDays>0;
+  const mer=hasAds&&cur.ads? cur.sales/cur.ads : null;
+  const merP=prv&&prv.adDays&&prv.ads? prv.sales/prv.ads : null;
+  const cac=hasAds&&cur.newc? cur.ads/cur.newc : null;
+  const cacP=prv&&prv.adDays&&prv.newc? prv.ads/prv.newc : null;
+  const ncRoas=hasAds&&cur.ads? cur.newRev/cur.ads : null;
+  const ncRoasP=prv&&prv.adDays&&prv.ads? prv.newRev/prv.ads : null;
+
+  const box=$('#econStats'); box.replaceChildren();
+  const card=(v,l,chg,goodUp=true)=>{ const s=el('div','stat'); const b=el('b'); b.append(document.createTextNode(v));
+    if(chg!=null) b.append(document.createTextNode(' '), el('span','chip '+cls(chg,goodUp),pctTxt(chg)));
+    s.append(b, el('span',null,l)); box.append(s); };
+  card(mer!=null? mer.toFixed(2)+'x':'—', hasAds?`MER (Sales ÷ AED ${fmt0(cur.ads)} ads)`:'MER (upload Meta ads export)', mer!=null&&merP!=null?pct(mer,merP):null, true);
+  card(cac!=null? 'AED '+fmt2(cac):'—', hasAds?`Blended CAC (${cur.newc} new buyers)`:'Blended CAC (needs Meta export)', cac!=null&&cacP!=null?pct(cac,cacP):null, false);
+  card(ncRoas!=null? ncRoas.toFixed(2)+'x':'—', hasAds?`New Customer ROAS (AED ${fmt0(cur.newRev)} new rev)`:'New Customer ROAS (needs Meta)', ncRoas!=null&&ncRoasP!=null?pct(ncRoas,ncRoasP):null, true);
+  card('AED '+fmt0(gp), `Est. Gross Profit (${ECON.gm}% margin)`, gpP!=null?pct(gp,gpP):null, true);
+  card('AED '+fmt0(contrib), hasAds?'Contribution Margin after Ads & Ops':'Est. Margin after Ops (no ad spend yet)', contribP!=null?pct(contrib,contribP):null, true);
+  // Margin-Adjusted LTV, LTV:CAC & Payback
+  const namedOrders=ORDERS.filter(o=>!o.v&&o.c);
+  const totNamedCust=Object.keys(FIRST).length||1;
+  const totNamedRev=namedOrders.reduce((s,o)=>s+o.t,0);
+  const avgCustRev=totNamedRev/totNamedCust;
+  const avgCustOrd=namedOrders.length/totNamedCust;
+  const marginLtv=Math.max(0, avgCustRev*gm - avgCustOrd*del);
+  const profitPerOrder=Math.max(0, cur.aov*gm - del);
+  const ltvCac=(cac&&cac>0)? (marginLtv/cac) : null;
+  const paybackOrd=(cac&&profitPerOrder>0)? (cac/profitPerOrder) : null;
+  // Estimate median gap between orders for payback days
+  const allGaps=[];
+  for(const ds of Object.values(CDATES)){ if(ds.length>1) allGaps.push(ds[1]-ds[0]); }
+  allGaps.sort((a,b)=>a-b);
+  const medGap=allGaps.length? allGaps[Math.floor(allGaps.length/2)] : 14;
+  const paybackDays = paybackOrd!=null ? (paybackOrd<=1 ? 0 : Math.round((paybackOrd-1)*medGap)) : null;
+  card('AED '+fmt0(marginLtv), `Margin-Adj. LTV (avg ${avgCustOrd.toFixed(1)} orders)`, null, true);
+  if(ltvCac!=null){
+    const health=ltvCac>=5?'scale headroom':ltvCac>=3?'healthy (≥3x)':ltvCac>=2?'watch closely':'below 2x';
+    card(ltvCac.toFixed(2)+'x', `LTV : CAC ratio (${health})`, null, true);
+    card(paybackOrd<=1?'Order 1':`${paybackOrd.toFixed(1)} orders`, paybackDays===0?'CAC paid back on 1st order':`est. ~${paybackDays} days to payback CAC`, null, false);
+  } else {
+    card('AED '+fmt0(marginLtv/3), 'Max affordable CAC (at 3:1 LTV:CAC)', null, true);
+  }
+  $('#econNote').textContent=hasAds
+    ? `Calculated for ${span(r.a,r.b)} using ${cur.adDays} days of uploaded Meta spend. Adjust Gross Margin % or Delivery Cost above to stress-test profitability.`
+    : `Showing estimated gross profit for ${span(r.a,r.b)}. Drop a daily Meta Ads export in the top-right to unlock MER, Blended CAC, New Customer ROAS and true Contribution Margin.`;
+
+  // Meta Ad Fatigue Monitor
+  const adDaysList=Object.keys(ADS).filter(d=>d>=r.a&&d<=r.b).sort();
+  const fatStats=$('#fatStats'); fatStats.replaceChildren();
+  const fatWarn=$('#fatWarn'); fatWarn.replaceChildren();
+  const fatBody=$('#fatBody');
+  const hasFatMetrics=adDaysList.some(d=>{ const x=adRec(d); return x&&(x.freq!=null||x.cpm!=null||x.ctr!=null); });
+  if(!adDaysList.length){
+    if(charts.fatChart){ charts.fatChart.destroy(); delete charts.fatChart; }
+    fatBody.innerHTML='<div class="empty"><b>No Meta Ads data for this date range</b>Export daily rows from Meta Ads Manager with <code>Day</code>, <code>Amount spent (AED)</code>, plus optional <code>Frequency</code>, <code>CPM</code> and <code>CTR</code>, then drop it on "+ Meta ads export" above.</div>';
+  } else {
+    if(!$('#fatChart')){ fatBody.innerHTML='<div class="chartbox sm"><canvas id="fatChart" data-seen="1"></canvas></div>'; }
+    const recs=adDaysList.map(d=>({d,...adRec(d)}));
+    const avgOf=(list,k)=>{ const arr=list.map(x=>x[k]).filter(v=>v!=null&&v>0); return arr.length? arr.reduce((a,b)=>a+b,0)/arr.length : null; };
+    const af=avgOf(recs,'freq'), acpm=avgOf(recs,'cpm'), actr=avgOf(recs,'ctr');
+    const totSpend=recs.reduce((s,x)=>s+x.spend,0);
+    const pRecs=prv? Object.keys(ADS).filter(d=>d>=r.pa&&d<=r.pb).map(d=>adRec(d)) : [];
+    const pSpend=pRecs.length? pRecs.reduce((s,x)=>s+x.spend,0):null;
+    const paf=avgOf(pRecs,'freq'), pacpm=avgOf(pRecs,'cpm'), pactr=avgOf(pRecs,'ctr');
+    const fs=(v,l,chg,goodUp=true)=>{ const s=el('div','stat'); const b=el('b'); b.append(document.createTextNode(v));
+      if(chg!=null) b.append(el('span','chip '+cls(chg,goodUp),pctTxt(chg)));
+      s.append(b, el('span',null,l)); fatStats.append(s); };
+    fs('AED '+fmt0(totSpend), `ad spend (${recs.length}d)`, pSpend?pct(totSpend,pSpend):null, false);
+    fs(af!=null? af.toFixed(2):'—', 'avg frequency', af!=null&&paf?pct(af,paf):null, false);
+    fs(acpm!=null? 'AED '+acpm.toFixed(2):'—', 'avg CPM', acpm!=null&&pacpm?pct(acpm,pacpm):null, false);
+    fs(actr!=null? actr.toFixed(2)+'%':'—', 'avg CTR', actr!=null&&pactr?pct(actr,pactr):null, true);
+    if(af!=null&&af>=3){
+      fatWarn.innerHTML=`<div class="callout warn"><span>⚠️</span><div><b>Creative fatigue signal:</b> Average frequency is ${af.toFixed(2)} (above 3.0). Rotate fresh creatives or widen audiences before CPA climbs.</div></div>`;
+    } else if(!hasFatMetrics){
+      fatWarn.innerHTML=`<div class="callout"><span>ℹ️</span><div>Spend is loaded, but Frequency/CPM/CTR columns weren't in the file. Include them in your Meta export to track fatigue lines alongside spend.</div></div>`;
+    }
+    const fm=state.fatMetric||'freq';
+    const fLab={freq:'Frequency',cpm:'CPM (AED)',ctr:'CTR (%)'}[fm];
+    const fo=baseOpts();
+    fo.scales.y2={position:'right',beginAtZero:true,grid:{display:false},border:{display:false},ticks:{color:'#FF9F5A'}};
+    fo.plugins={legend:{display:true}};
+    mkChart('fatChart',{data:{labels:recs.map(x=>nice(x.d)),datasets:[
+      {type:'bar',label:'Ad spend (AED)',data:recs.map(x=>x.spend),backgroundColor:'rgba(61,220,151,.45)',borderRadius:6,maxBarThickness:26,yAxisID:'y',order:2},
+      {type:'line',label:fLab,data:recs.map(x=>x[fm]),borderColor:'#FF9F5A',backgroundColor:'#FF9F5A',borderWidth:2.2,pointRadius:2,tension:.3,yAxisID:'y2',spanGaps:true,order:1}
+    ]},options:fo});
+  }
+
+  // GA4 Blended Funnel
+  const gaDays=Object.keys(GA4).filter(d=>d>=r.a&&d<=r.b).sort();
+  const gaStats=$('#gaStats'); gaStats.replaceChildren();
+  const gaBody=$('#gaBody');
+  if(!gaDays.length){
+    if(charts.gaChart){ charts.gaChart.destroy(); delete charts.gaChart; }
+    gaBody.innerHTML='<div class="empty"><b>No GA4 sessions for this date range</b>Export daily traffic from Google Analytics 4 with <code>Date</code> and <code>Sessions</code> columns, then drop it on "+ GA4 daily sessions export" above to unlock Conversion Rate &amp; Revenue per Session.</div>';
+  } else {
+    if(!$('#gaChart')){ gaBody.innerHTML='<div class="chartbox sm"><canvas id="gaChart" data-seen="1"></canvas></div>'; }
+    let gaOrd=0, gaRev=0, gaSess=0;
+    const rows=gaDays.map(d=>{ const a=agg(d,d); const s=GA4[d]||0; gaOrd+=a.orders; gaRev+=a.sales; gaSess+=s; return {d, s, cr:s?a.orders/s*100:0, rpv:s?a.sales/s:0}; });
+    const cr=gaSess? gaOrd/gaSess*100 : 0, rpv=gaSess? gaRev/gaSess : 0;
+    let pSess=0, pCr=null, pRpv=null;
+    if(prv){
+      const pGa=Object.keys(GA4).filter(d=>d>=r.pa&&d<=r.pb);
+      if(pGa.length){ let po=0,pr=0; pGa.forEach(d=>{ const a=agg(d,d); po+=a.orders; pr+=a.sales; pSess+=(GA4[d]||0); }); if(pSess){ pCr=po/pSess*100; pRpv=pr/pSess; } }
+    }
+    const gs=(v,l,chg)=>{ const s=el('div','stat'); const b=el('b'); b.append(document.createTextNode(v));
+      if(chg!=null) b.append(el('span','chip '+cls(chg),pctTxt(chg)));
+      s.append(b, el('span',null,l)); gaStats.append(s); };
+    gs(fmt0(gaSess), `sessions (${gaDays.length}d)`, pSess?pct(gaSess,pSess):null);
+    gs(cr.toFixed(2)+'%', 'blended conversion rate', pCr?pct(cr,pCr):null);
+    gs('AED '+fmt2(rpv), 'revenue per session', pRpv?pct(rpv,pRpv):null);
+    const go=baseOpts();
+    go.scales.y2={position:'right',beginAtZero:true,grid:{display:false},border:{display:false},ticks:{color:'#C6F36B',callback:v=>v+'%'}};
+    go.plugins={legend:{display:true}};
+    mkChart('gaChart',{data:{labels:rows.map(x=>nice(x.d)),datasets:[
+      {type:'bar',label:'Sessions',data:rows.map(x=>x.s),backgroundColor:'rgba(143,124,255,.45)',borderRadius:6,maxBarThickness:26,yAxisID:'y',order:2},
+      {type:'line',label:'Conversion rate %',data:rows.map(x=>+x.cr.toFixed(2)),borderColor:'#C6F36B',backgroundColor:'#C6F36B',borderWidth:2.2,pointRadius:2,tension:.3,yAxisID:'y2',order:1}
+    ]},options:go});
+  }
+
+  // Channels & Coupon Promo Dependency
+  const chStats=$('#chStats'); chStats.replaceChildren();
+  const chBody=$('#chBody');
+  const A=dnum(r.a), B=dnum(r.b);
+  const valid=ORDERS.filter(o=>!o.v && dnum(o.d)>=A && dnum(o.d)<=B);
+  const hasCp=valid.some(o=>o.cp), hasCh=valid.some(o=>o.ch);
+  const mode=state.chMode||'coupon';
+  if((mode==='coupon'&&!hasCp) || (mode==='channel'&&!hasCh)){
+    chBody.innerHTML=`<div class="empty"><b>No ${mode==='coupon'?'Coupon Code':'Channel / UTM'} column found in ${span(r.a,r.b)}</b>Add an optional <code>Coupon</code> (or <code>Promo Code</code>) and/or <code>Channel</code> (or <code>UTM Source</code>) column to your OpenCart Excel export and drop it at the top to see revenue split and Promo Dependency %.</div>`;
+  } else {
+    const map={}; let promoOrders=0, promoRev=0, totRev=0, totDisc=0;
+    for(const o of valid){
+      totRev+=o.t; totDisc+=(o.ds||0);
+      if(o.cp){ promoOrders++; promoRev+=o.t; }
+      const key = mode==='coupon'? (o.cp||'No coupon (full price)') : (o.ch||'Unattributed / Direct');
+      if(!map[key]) map[key]={k:key,o:0,r:0,d:0};
+      map[key].o++; map[key].r+=o.t; map[key].d+=(o.ds||0);
+    }
+    const cs=(v,l)=>{ const s=el('div','stat'); s.append(el('b',null,v), el('span',null,l)); chStats.append(s); };
+    if(hasCp){
+      cs(valid.length?(promoOrders/valid.length*100).toFixed(1)+'%':'0%', `promo order share (${promoOrders}/${valid.length})`);
+      cs(totRev?(promoRev/totRev*100).toFixed(1)+'%':'0%', 'promo revenue dependency');
+      if(totDisc>0) cs('AED '+fmt0(totDisc), 'total coupon discounts');
+    }
+    const list=Object.values(map).sort((a,b)=>b.r-a.r);
+    const tw=el('div','tw'); const tbEl=el('table'); tbEl.style.minWidth='540px';
+    const tb=tableHead(tbEl,[mode==='coupon'?'Coupon / Promo':'Channel / Source','Orders','Sales (AED)','Share','Avg Order'].concat(totDisc>0?['Discount (AED)']:[]));
+    list.forEach(x=>{
+      const tr=el('tr');
+      tr.append(el('td',null,x.k), el('td',null,fmt0(x.o)), el('td',null,fmt0(x.r)), el('td',null,(totRev?x.r/totRev*100:0).toFixed(1)+'%'), el('td',null,fmt2(x.o?x.r/x.o:0)));
+      if(totDisc>0) tr.append(el('td',null,fmt0(x.d)));
+      tb.append(tr);
+    });
+    tw.append(tbEl); chBody.replaceChildren(tw);
+  }
 }
 
 /* ---------- interactions ---------- */
@@ -985,7 +2047,31 @@ $$('#xPreset button').forEach(b=>b.addEventListener('click',()=>{ const bg=$('#x
 $('#xFrom').addEventListener('change',e=>{ if(e.target.value){ xCustom(); xs.from=e.target.value; if(xs.to<xs.from) xs.to=xs.from; renderExplore(); } });
 $('#xTo').addEventListener('change',e=>{ if(e.target.value){ xCustom(); xs.to=e.target.value; if(xs.from>xs.to) xs.from=xs.to; renderExplore(); } });
 $$('.xdates .datebtn').forEach(l=>l.addEventListener('click',()=>{ const i=l.querySelector('input'); try{ i.showPicker(); }catch(_){} }));
-wireSeg('#cmpMode','mode','mode'); wireSeg('#fRange','fRange','chart'); wireSeg('#mMetric','mMetric','chart'); wireSeg('#wMetric','wMetric','chart'); wireSeg('#wRange','wRange','chart');
+wireSeg('#cmpMode','mode','mode'); wireSeg('#mMetric','mMetric','chart'); wireSeg('#wMetric','wMetric','chart');
+wireSeg('#cMode','cMode','chart'); wireSeg('#dowMetric','dowMetric','chart'); wireSeg('#fatMetric','fatMetric','chart'); wireSeg('#chMode','chMode','chart');
+mountDateBar('#cmpBar','cmp',()=>renderPairs(range()[1],'mode'));
+mountDateBar('#monBar','mon',()=>renderMonthly(...range()));
+mountDateBar('#wkBar','wk',()=>renderWeekly(...range()));
+mountDateBar('#custBar','cust',()=>renderCustomers(range()[1]));
+mountDateBar('#retBar','ret',()=>renderRetention(...range()));
+mountDateBar('#merchBar','merch',()=>renderMerch(...range()));
+mountDateBar('#econBar','econ',()=>renderEconomics(...range()));
+mountDateBar('#folBar','fol',()=>renderFollowers(range()[1]));
+wireSeg('#briefWin','briefWin','chart');
+wireSeg('#cohortMode','cohortMode','chart');
+wireSeg('#skuMode','skuMode','chart');
+$('#copyBriefBtn').addEventListener('click',async()=>{
+  try{ await navigator.clipboard.writeText(LAST_BRIEF_TXT); toast('Executive brief copied to clipboard.'); }
+  catch(_){ const ta=document.createElement('textarea'); ta.value=LAST_BRIEF_TXT; document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove(); toast('Executive brief copied.'); }
+});
+$('#threshInput').addEventListener('change',e=>{ const v=+e.target.value; if(v>=20){ ECON.thresh=v; saveEcon(); renderMerch(...range()); } });
+$('#threshAutoBtn').addEventListener('click',()=>{ ECON.thresh=null; saveEcon(); renderMerch(...range()); toast('Threshold reset to auto recommendation.'); });
+$('#fileSKU').addEventListener('change',e=>{ if(e.target.files[0]) handleItems(e.target.files[0]); e.target.value=''; });
+const syncEcon=(gm,del)=>{ ECON.gm=Math.max(1,Math.min(95,gm)); ECON.del=Math.max(0,del); $('#gmRange').value=ECON.gm; $('#gmInput').value=ECON.gm; $('#delInput').value=ECON.del; saveEcon(); renderEconomics(...range()); };
+$('#gmRange').addEventListener('input',e=>syncEcon(+e.target.value,ECON.del));
+$('#gmInput').addEventListener('change',e=>syncEcon(+e.target.value||30,ECON.del));
+$('#delInput').addEventListener('change',e=>syncEcon(ECON.gm,+e.target.value||0));
+$('#fileGA4').addEventListener('change',e=>{ if(e.target.files[0]) handleGA4(e.target.files[0]); e.target.value=''; });
 $('#startDate').addEventListener('change',e=>{ if(e.target.value){ state.start=e.target.value; render('mode'); } });
 $('#startDate').closest('.datebtn').addEventListener('click',e=>{ const i=$('#startDate'); try{ i.showPicker(); }catch(_){} });
 $('#file').addEventListener('change',e=>{ if(e.target.files.length) handleOrders([...e.target.files]); e.target.value=''; });
@@ -995,7 +2081,7 @@ const drop=$('#drop');
 ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over');}));
 ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over');}));
 drop.addEventListener('drop',e=>{ const f=[...e.dataTransfer.files]; if(f.length) handleOrders(f); });
-$('#resetBtn').addEventListener('click',()=>{ try{['orders','ads','src','fol'].forEach(k=>localStorage.removeItem('fmcgReport.'+k));}catch(_){} loadBuiltin(); loadFol(); ADS={}; source=BUILTIN_SRC; render('update'); toast('Back to the built-in data.'); });
+$('#resetBtn').addEventListener('click',()=>{ try{['orders','ads','src','fol','ga4','items'].forEach(k=>localStorage.removeItem('fmcgReport.'+k));}catch(_){} loadBuiltin(); loadFol(); loadGA4(); loadItems(); ADS={}; source=BUILTIN_SRC; render('update'); toast('Back to the built-in data.'); });
 
 /* ---------- growth ideas page ---------- */
 const STAGES=[
@@ -1081,7 +2167,8 @@ function showPage(p, push){
 $('#pageBtn').addEventListener('click',()=>showPage($('#pgIdeas').hidden?'ideas':'report',true));
 
 /* ---------- start ---------- */
-loadFol();
+loadFol(); loadGA4(); loadItems(); loadEcon();
+$('#gmRange').value=ECON.gm; $('#gmInput').value=ECON.gm; $('#delInput').value=ECON.del;
 if (!loadLocal()) loadBuiltin();
 render('init');
 $$('.seg').forEach(segPill);
@@ -1120,7 +2207,7 @@ else {
 }
 // charts draw as they scroll into view
 const io=new IntersectionObserver(es=>es.forEach(en=>{ if(!en.isIntersecting) return; const id=en.target.id; en.target.dataset.seen='1'; if(pending[id]){ pending[id](); delete pending[id]; } io.unobserve(en.target); }),{threshold:.25});
-['spark','xChart','mChart','wChart','cChart','fChart'].forEach(id=>io.observe(document.getElementById(id)));
+['spark','xChart','mChart','wChart','cChart','rChart','aovChart','fatChart','gaChart','fChart'].forEach(id=>{ const n=document.getElementById(id); if(n) io.observe(n); });
 if(location.hash==='#ideas') showPage('ideas',false);
 window.addEventListener('beforeprint',()=>{ $$('.ifade').forEach(e=>{e.style.opacity=1;e.style.transform='none';e.style.filter='none';}); $$('.fade').forEach(e=>{e.style.opacity=1;e.style.transform='none';e.style.filter='none';}); Object.keys(pending).forEach(k=>{pending[k]();delete pending[k];}); });
 </script>
