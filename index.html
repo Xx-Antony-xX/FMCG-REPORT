@@ -1855,9 +1855,7 @@ function renderBrief(lo,hi){
     d.innerHTML=`<span class="bic">${it.ic}</span><div>${it.html}</div>`;
     list.append(d);
   });
-  LAST_BRIEF_TXT = `FMCG Basket Executive Brief (${span(a,b)} vs ${span(pa,pb)})
-` + items.map(x=>'• '+x.txt).join('
-');
+  LAST_BRIEF_TXT = `FMCG Basket Executive Brief (${span(a,b)} vs ${span(pa,pb)})\n` + items.map(x=>'• '+x.txt).join('\n');
 }
 
 function renderEconomics(lo,hi){
